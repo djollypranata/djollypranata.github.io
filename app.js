@@ -27,7 +27,8 @@ $("#experience").innerHTML=portfolio.experience.map(j=>`
  <article class="experience-item reveal"><div class="experience-date">${esc(j.period)}<small>${esc(j.location)}</small></div><div><h3>${esc(j.role)}</h3><div class="experience-company">${esc(j.company)}</div><div class="experience-projects">${esc(j.projects)}</div><ul>${j.points.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></div></article>`).join("");
 
 $("#languages").innerHTML=portfolio.languages.map(v=>`<span>${esc(v)}</span>`).join("");
-$("#credentials").innerHTML=portfolio.credentials.map(c=>`
+$("#credentials").innerHTML=portfolio.credentials.map((c,i)=>c.preview?`
+ <article class="credential has-preview" role="button" tabindex="0" data-cert="${i}"><time>${esc(c.date)}</time><div><h4>${esc(c.title)}</h4><p>${esc(c.issuer)} · ${esc(c.detail)}</p></div><span class="cert-preview-pill mono">PREVIEW ↗</span></article>`:`
  <article class="credential"><time>${esc(c.date)}</time><div><h4>${esc(c.title)}</h4><p>${esc(c.issuer)} · ${esc(c.detail)}</p></div></article>`).join("");
 
 const dialog=$("#projectDialog");
@@ -40,12 +41,25 @@ function openProject(index){
  ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">OPEN LIVE APPLICATION ↗</a>`:""}</div>`;
  dialog.showModal();
 }
+function openCert(index){
+ const c=portfolio.credentials[index];if(!c||!c.preview)return;
+ $("#dialogBody").innerHTML=`<div class="dialog-content"><span class="label">VERIFIED CREDENTIAL · ${esc(c.date)}</span><h2>${esc(c.title)}</h2><p>${esc(c.issuer)} · ${esc(c.detail)}</p>
+ <div class="cert-preview-wrap"><img class="cert-preview-img" src="${esc(c.preview)}" alt="${esc(c.title)} certificate preview"></div>
+ ${c.pdf?`<a href="${esc(c.pdf)}" target="_blank" rel="noopener">OPEN ORIGINAL PDF ↗</a>`:""}</div>`;
+ dialog.showModal();
+}
 $("#otherProjects").addEventListener("click",e=>{const row=e.target.closest("[data-project]");if(row)openProject(Number(row.dataset.project))});
 $("#otherProjects").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("[data-project]")){e.preventDefault();openProject(Number(e.target.dataset.project))}});
+$("#credentials").addEventListener("click",e=>{const row=e.target.closest("[data-cert]");if(row)openCert(Number(row.dataset.cert))});
+$("#credentials").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("[data-cert]")){e.preventDefault();openCert(Number(e.target.dataset.cert))}});
 $("#closeDialog").addEventListener("click",()=>dialog.close());
 dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
 const nav=$("#nav");$("#menuToggle").addEventListener("click",()=>nav.classList.toggle("open"));
 nav.addEventListener("click",e=>{if(e.target.closest("a"))nav.classList.remove("open")});
-const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.1});
-document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-innerHeight;$("#progress").style.width=`${max>0?scrollY/max*100:0}%`},{passive:true});
+const revealEls=[...document.querySelectorAll(".reveal")];
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.01,rootMargin:"0px 0px 80px 0px"});
+revealEls.forEach(el=>io.observe(el));
+function revealInView(){revealEls.forEach(el=>{if(!el.classList.contains("visible")&&el.getBoundingClientRect().top<=innerHeight+80){el.classList.add("visible");io.unobserve(el)}})}
+revealInView();
+window.addEventListener("hashchange",()=>setTimeout(revealInView,80));
+window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-innerHeight;$("#progress").style.width=`${max>0?scrollY/max*100:0}%`;revealInView()},{passive:true});

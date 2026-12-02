@@ -210,25 +210,41 @@
       "date": "Aug 2026",
       "title": "Mini Bootcamp: AI Agent & Automation for Non-Tech Professionals",
       "issuer": "Belajarlagi",
-      "detail": "Credential ID: BL-MBAA2-2026071"
+      "detail": "Credential ID: BL-MBAA2-2026071",
+      "preview": "/public/images/certificates/belajarlagi-ai-agent-automation-2026.jpg",
+      "pdf": "/public/certificates/belajarlagi-ai-agent-automation-2026.pdf"
     },
     {
       "date": "Jan 2026",
       "title": "Practical Training: Analyzing & Visualizing Data with Microsoft Power BI",
       "issuer": "Taalenta Inteleksia",
-      "detail": "Credential ID: 60690/SRT-W/TLNT-O/I/2026"
+      "detail": "Credential ID: 60690/SRT-W/TLNT-O/I/2026",
+      "preview": "/public/images/certificates/taalenta-power-bi-2026.jpg",
+      "pdf": "/public/certificates/taalenta-power-bi-2026.pdf"
     },
     {
       "date": "Aug 2022",
       "title": "Applied Corporate and Individual Tax Compliance Training",
       "issuer": "Institute of Indonesia Chartered Accountants (IAI)",
-      "detail": "Certificate No. 99867"
+      "detail": "Certificate No. 99867",
+      "preview": "/public/images/certificates/iai-brevet-pajak-ab-2022.jpg",
+      "pdf": "/public/certificates/iai-brevet-pajak-ab-2022.pdf"
     },
     {
       "date": "Apr 2022",
       "title": "EF SET English Certificate — C1 Advanced (62/100)",
       "issuer": "EF Education First",
-      "detail": "Credential ID: QZB3As"
+      "detail": "Credential ID: QZB3As",
+      "preview": "/public/images/certificates/efset-english-c1-2022.jpg",
+      "pdf": "/public/certificates/efset-english-c1-2022.pdf"
+    },
+    {
+      "date": "Apr 2016",
+      "title": "Quality Management System: Internal Auditor Course ISO 9001:2015",
+      "issuer": "BSI Training Academy",
+      "detail": "Certificate No. QMS 03 01/16 12277",
+      "preview": "/public/images/certificates/bsi-iso-9001-internal-auditor-2016.jpg",
+      "pdf": "/public/certificates/bsi-iso-9001-internal-auditor-2016.pdf"
     }
   ],
   "languages": [

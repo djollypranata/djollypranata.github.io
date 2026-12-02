@@ -1,0 +1,239 @@
+{
+  "profile": {
+    "name": "Djolly Pranata",
+    "fullName": "Djolly Pranata Tjakrapawira",
+    "role": "Project Accountant · Finance Operations · Systems Builder",
+    "status": "OPEN TO GLOBAL OPPORTUNITIES",
+    "headline": "I bring financial clarity to complex projects.",
+    "intro": "I’m Djolly Pranata, a Project Accountant and Finance Operations Specialist with 9+ years of experience across major infrastructure and property developments. I combine rigorous project finance, multi-site controls, and practical automation to make financial operations faster, clearer, and more reliable.",
+    "location": "Jakarta, Indonesia",
+    "relocation": "Open to international relocation",
+    "email": "tjakrapawiradjolly@gmail.com",
+    "phone": "+62 857-2027-4340",
+    "phoneHref": "tel:+6285720274340",
+    "linkedin": "https://www.linkedin.com/in/djollypranata",
+    "linkedinLabel": "linkedin.com/in/djollypranata",
+    "emailSubject": "Opportunity to work together",
+    "footerHeadline": "Let’s make your finance operations work smarter."
+  },
+  "metrics": [
+    {
+      "value": "9+",
+      "label": "Years of experience",
+      "detail": "Project accounting & finance operations"
+    },
+    {
+      "value": "900+",
+      "label": "People supported",
+      "detail": "Peak workforce across HRIS & payroll"
+    },
+    {
+      "value": "40%",
+      "label": "Faster reporting prep",
+      "detail": "Through ERP workflow automation"
+    },
+    {
+      "value": "30%",
+      "label": "Reporting efficiency gain",
+      "detail": "Across multi-project operations"
+    }
+  ],
+  "projects": [
+    {
+      "number": "01",
+      "type": "INTERNAL ERP · LIVE",
+      "name": "GATE — Multi-Project Expense & Approval ERP",
+      "description": "A centralized workflow for site expenses, multi-tier approvals, petty cash vouchers, and Working Paper Reports across active project sites.",
+      "challenge": "Site finance teams across 5+ infrastructure projects relied on fragmented Excel files and manual chat approvals. This created inconsistent Chart of Accounts coding and slowed audit preparation.",
+      "approach": "Designed and deployed a centralized web application backed by Google Apps Script and Google Sheets. Added role-based access, multi-level approval routing, bulk A5 petty cash voucher PDF generation, and Working Paper Reports.",
+      "outcomes": [
+        "Standardized expense approvals and COA allocation across 5+ active sites.",
+        "Automated bulk A5 voucher generation, removing repetitive formatting work.",
+        "Created a clearer, audit-ready approval trail for project management and auditors."
+      ],
+      "stack": [
+        "Google Apps Script",
+        "Google Sheets",
+        "Google AI Studio",
+        "Role-based access"
+      ],
+      "url": "https://gate-app.ai.studio/",
+      "cta": "Explore live tool"
+    },
+    {
+      "number": "02",
+      "type": "EMPLOYEE SELF-SERVICE",
+      "name": "Worker ESS Digital Payslip Portal",
+      "description": "A mobile-friendly portal where site workers can independently view and verify their bi-weekly payslips.",
+      "challenge": "Printing and physically distributing payslips to up to 900+ workers across dispersed sites consumed administrative time and created avoidable payroll-day queries.",
+      "approach": "Built a lightweight Employee Self-Service portal using Google Apps Script, HTML, CSS, and JavaScript, connected to the master payroll ledger. Workers can view itemized earnings, overtime, allowances, deductions, and statutory tax withholdings.",
+      "outcomes": [
+        "Removed physical payslip printing and distribution for up to 900+ personnel.",
+        "Made pay components easier for employees to review independently.",
+        "Used existing Google Workspace infrastructure without recurring SaaS licensing."
+      ],
+      "stack": [
+        "Google Apps Script",
+        "HTML / CSS / JavaScript",
+        "Google Sheets HRIS"
+      ],
+      "url": "",
+      "cta": "Case study"
+    },
+    {
+      "number": "03",
+      "type": "HRIS & PAYROLL ENGINE",
+      "name": "900+ Workforce HRIS & Bi-Weekly Payroll",
+      "description": "A unified employee master database and payroll workflow coordinating attendance, overtime, allowances, deductions, and bank-ready payout files.",
+      "challenge": "Bi-weekly payroll for a fluctuating workforce of up to 900+ people required accurate reconciliation across multiple sites and employee pay components.",
+      "approach": "Created an HRIS master database integrated with scripted Google Sheets workflows, data validation, PTKP tax logic, and bank-ready bulk transfer exports alongside cash disbursement schedules.",
+      "outcomes": [
+        "Supported bi-weekly bank transfers and cash disbursements for up to 900+ personnel at peak.",
+        "Reduced manual formula handling across attendance, overtime, allowances, and deductions.",
+        "Aligned HR headcount, project cost allocation, and bank payout files."
+      ],
+      "stack": [
+        "Google Sheets Queries",
+        "Apps Script",
+        "Data validation",
+        "Bank MCM export"
+      ],
+      "url": "",
+      "cta": "Case study"
+    },
+    {
+      "number": "04",
+      "type": "EXECUTIVE BI",
+      "name": "Multi-Site Cost Control & Cash Flow BI Suite",
+      "description": "Interactive dashboards that give project managers clearer visibility into cost performance, budget variances, and cash positions.",
+      "challenge": "Manual Excel consolidation delayed monthly management reporting and made it harder to compare performance across active project sites.",
+      "approach": "Replaced fragmented file exchanges with centralized Google Sheets data pipelines feeding Microsoft Power BI and Looker Studio dashboards for management reporting.",
+      "outcomes": [
+        "Cut monthly financial reporting preparation time by 40%.",
+        "Improved cross-project reporting efficiency by 30%.",
+        "Supported liquidity forecasting and visibility across 5+ active sites."
+      ],
+      "stack": [
+        "Microsoft Power BI",
+        "Looker Studio",
+        "Google Sheets data pipelines"
+      ],
+      "url": "",
+      "cta": "Case study"
+    }
+  ],
+  "experience": [
+    {
+      "period": "Sep 2022 – Present",
+      "company": "PT Geotekindo (Geoharbour Group)",
+      "role": "Project Accountant & Finance Operations",
+      "location": "North Jakarta, Indonesia",
+      "projects": "New Priok Container Terminal 1 · Jakarta–Bandung High-Speed Railway · PIK Golf Island · PIK 2 Bridges · Meikarta",
+      "points": [
+        "Manage project accounting, cost control, and cash flow reporting across 5+ major infrastructure and property developments, reporting directly to expatriate Project Managers.",
+        "Supervise up to 4 site finance staff and oversee daily bank reconciliations, liquidity forecasting, and cash monitoring.",
+        "Administer unified HRIS and bi-weekly payroll operations for up to 900+ personnel at peak.",
+        "Build finance tools and BI dashboards, contributing to 40% faster monthly reporting preparation and 30% higher cross-project reporting efficiency."
+      ]
+    },
+    {
+      "period": "Apr 2017 – Sep 2023",
+      "company": "PT Geotekindo (Geoharbour Group)",
+      "role": "Project Accountant (Multi-Site Projects)",
+      "location": "Greater Jakarta & Bandung, Indonesia",
+      "projects": "Jakarta–Bandung High-Speed Railway · Meikarta · PIK 2 Bridges · PIK Golf Island",
+      "points": [
+        "Monitored multi-site cash flow and prepared structured financial reports for management and external stakeholders.",
+        "Verified site expenses, supplier invoices, and reimbursement claims against project budgets and Chart of Accounts allocations.",
+        "Built a project HRIS database and standardized financial reporting templates and data validation rules across sites.",
+        "Mentored up to 3 site finance staff and supported audits and statutory tax compliance."
+      ]
+    },
+    {
+      "period": "Nov 2015 – Mar 2017",
+      "company": "PT Tri Link Indonesia",
+      "role": "Junior Accounting & Finance Officer",
+      "location": "Jakarta, Indonesia",
+      "projects": "Oil & Gas Outsourcing Multi-Site Projects",
+      "points": [
+        "Compiled multi-site financial data into monthly, quarterly, and annual management reports.",
+        "Recorded project expenses under internal control procedures, reconciled project accounts, and supported month-end and year-end closing."
+      ]
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Project Accounting & Cost Control",
+      "items": [
+        "Multi-project cost tracking, budgeting & forecasting",
+        "Cost variance analysis, allocation & accruals",
+        "Supplier invoice and vendor contract verification",
+        "AR collections and period-end closing"
+      ]
+    },
+    {
+      "title": "Treasury & Cash Control",
+      "items": [
+        "Multi-site cash flow reporting",
+        "Liquidity forecasting and cash monitoring",
+        "Daily bank statement reconciliations",
+        "Inter-project account reconciliations"
+      ]
+    },
+    {
+      "title": "Payroll & HRIS Operations",
+      "items": [
+        "HRIS master database setup and maintenance",
+        "Bi-weekly payroll for 900+ personnel",
+        "Attendance, overtime, meal and loan reconciliation",
+        "Statutory deductions and ESS payslip portals"
+      ]
+    },
+    {
+      "title": "Finance Systems & BI",
+      "items": [
+        "Custom internal ERP workflow design",
+        "Google Apps Script and AppSheet automation",
+        "Microsoft Power BI and Looker Studio",
+        "Advanced Excel and Google Sheets"
+      ]
+    }
+  ],
+  "credentials": [
+    {
+      "date": "May 2015",
+      "title": "Bachelor’s Degree in Accounting (S.Akun.)",
+      "issuer": "Universitas Advent Indonesia, Bandung",
+      "detail": "GPA 3.05 / 4.00"
+    },
+    {
+      "date": "Aug 2026",
+      "title": "Mini Bootcamp: AI Agent & Automation for Non-Tech Professionals",
+      "issuer": "Belajarlagi",
+      "detail": "Credential ID: BL-MBAA2-2026071"
+    },
+    {
+      "date": "Jan 2026",
+      "title": "Practical Training: Analyzing & Visualizing Data with Microsoft Power BI",
+      "issuer": "Taalenta Inteleksia",
+      "detail": "Credential ID: 60690/SRT-W/TLNT-O/I/2026"
+    },
+    {
+      "date": "Aug 2022",
+      "title": "Applied Corporate and Individual Tax Compliance Training",
+      "issuer": "Institute of Indonesia Chartered Accountants (IAI)",
+      "detail": "Certificate No. 99867"
+    },
+    {
+      "date": "Apr 2022",
+      "title": "EF SET English Certificate — C1 Advanced (62/100)",
+      "issuer": "EF Education First",
+      "detail": "Credential ID: QZB3As"
+    }
+  ],
+  "languages": [
+    "English — C1 Advanced",
+    "Indonesian — Native",
+    "Chinese — Limited Working"
+  ]
+}

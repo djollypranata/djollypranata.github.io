@@ -56,9 +56,9 @@ $("#heroRoles").addEventListener("click",e=>{
 });
 $("#solutions").addEventListener("click",e=>{const btn=e.target.closest("[data-open-case]");if(btn)openProject(Number(btn.dataset.openCase))});
 
-const other=portfolio.projects.filter(x=>x.number!=="01");
-$("#otherProjects").innerHTML=other.map((x,i)=>`
- <article class="project-row reveal" role="button" tabindex="0" data-project="${portfolio.projects.indexOf(x)}"><span class="num">0${i+2}</span><div><h4>${esc(x.name)}</h4>${x.impact?`<span class="project-impact mono">${esc(x.impact)}</span>`:""}</div><p>${esc(x.description)}</p><span class="arrow">↗</span></article>`).join("");
+const other=portfolio.projects.filter(x=>x.number!=="01"&&x.number!=="02");
+$("#otherProjects").innerHTML=other.map(x=>`
+ <article class="project-row reveal" role="button" tabindex="0" data-project="${portfolio.projects.indexOf(x)}"><span class="num">${esc(x.number)}</span><div><h4>${esc(x.name)}</h4>${x.impact?`<span class="project-impact mono">${esc(x.impact)}</span>`:""}</div><p>${esc(x.description)}</p><span class="arrow">↗</span></article>`).join("");
 
 $("#engagements").innerHTML=portfolio.engagements.map(e=>`
  <article class="engagement-card reveal"><span>${esc(e.type)}</span><h3>${esc(e.title)}</h3><p>${esc(e.description)}</p></article>`).join("");
@@ -75,6 +75,7 @@ const dialog=$("#projectDialog");
 function openProject(index){
  const x=portfolio.projects[index];if(!x)return;
  $("#dialogBody").innerHTML=`<div class="dialog-content"><span class="label">${esc(x.type)} / CASE STUDY</span><h2>${esc(x.name)}</h2><p>${esc(x.description)}</p>
+ ${x.images?.length?`<div class="modal-gallery">${x.images.map(img=>`<figure><img src="${esc(img.src)}" alt="${esc(img.alt||x.name)}"><figcaption class="mono">${esc(img.caption||"")}</figcaption></figure>`).join("")}</div>`:""}
  <h3>THE CHALLENGE</h3><p>${esc(x.challenge)}</p><h3>WHAT WAS BUILT</h3><p>${esc(x.approach)}</p>
  <h3>BUSINESS OUTCOMES</h3><ul>${x.outcomes.map(v=>`<li>${esc(v)}</li>`).join("")}</ul>
  <h3>TOOLS & TECHNOLOGY</h3><div class="stack">${x.stack.map(v=>`<span>${esc(v)}</span>`).join("")}</div>

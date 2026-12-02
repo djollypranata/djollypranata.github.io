@@ -67,7 +67,19 @@
         "Role-based access"
       ],
       "url": "https://gate-app.ai.studio/",
-      "cta": "Explore live tool"
+      "cta": "Explore live tool",
+      "images": [
+        {
+          "src": "/public/images/gate-login.jpg",
+          "caption": "01 · Login & Role-Based Access",
+          "alt": "GATE login screen with email authentication and Google Drive admin connection"
+        },
+        {
+          "src": "/public/images/gate-transactions-redacted.jpg",
+          "caption": "02 · Finance Control Dashboard (Rupiah Redacted)",
+          "alt": "GATE finance dashboard showing approval status and recent transaction workflow, with rupiah amounts blurred"
+        }
+      ]
     },
     {
       "number": "02",
@@ -86,9 +98,26 @@
         "HTML / CSS / JavaScript",
         "Google Sheets HRIS"
       ],
-      "url": "",
-      "cta": "Case study",
-      "impact": "900+ WORKERS · ZERO SAAS COST"
+      "url": "https://urlvanish.com/slipgajigeotekindo",
+      "cta": "View live ESS portal",
+      "impact": "900+ WORKERS · ZERO SAAS COST",
+      "images": [
+        {
+          "src": "/public/images/ess-login.jpg",
+          "caption": "01 · Employee Login Portal",
+          "alt": "Worker ESS Portal login screen for PT Geotekindo employees"
+        },
+        {
+          "src": "/public/images/ess-payslip-redacted.jpg",
+          "caption": "02 · Bi-Weekly Payslip (Rupiah Redacted)",
+          "alt": "Worker ESS mobile payslip showing work days, overtime hours, and redacted rupiah income breakdown"
+        },
+        {
+          "src": "/public/images/ess-attendance.jpg",
+          "caption": "03 · Attendance & Overtime Log",
+          "alt": "Worker ESS attendance calendar showing daily attendance and +2.5h overtime indicators"
+        }
+      ]
     },
     {
       "number": "03",
@@ -220,7 +249,7 @@
         "Statutory income tax deductions & Worker ESS digital payslip portal"
       ],
       "tools": ["900+ HRIS Master DB", "Bank MCM Payout Export", "PTKP / PPh Logic", "ESS Web Portal"],
-      "projectIndex": 2
+      "projectIndex": 1
     },
     {
       "number": "04",

@@ -1,93 +1,51 @@
 import portfolio from "./data/portfolio.json" with { type: "json" };
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const p=portfolio.profile;
+$("#status").textContent=p.status;
+$("#year").textContent=new Date().getFullYear();
+$("#contactEmail").href=`mailto:${p.email}?subject=${encodeURIComponent(p.emailSubject||"Opportunity to work together")}`;
+$("#emailText").href=`mailto:${p.email}`;$("#emailText").textContent=p.email;
+$("#phoneText").href=p.phoneHref;$("#phoneText").textContent=p.phone;
+$("#linkedin").href=p.linkedin;$("#linkedinText").href=p.linkedin;
 
-const $ = (selector) => document.querySelector(selector);
-const setText = (selector, value) => { const el = $(selector); if (el) el.textContent = value ?? ""; };
-const safe = (value = "") => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+$("#metrics").innerHTML=portfolio.metrics.map(m=>`
+ <article class="metric reveal"><strong>${esc(m.value)}</strong><h3>${esc(m.label)}</h3><p>${esc(m.detail)}</p></article>`).join("");
 
-function render() {
-  const p = portfolio.profile;
-  setText("#status", p.status);
-  setText("#headline", p.headline);
-  setText("#intro", p.intro);
-  setText("#location", p.location);
-  setText("#relocation", p.relocation);
-  setText("#fullName", p.fullName);
-  setText("#footerHeadline", p.footerHeadline);
-  setText("#emailText", p.email);
-  setText("#phoneText", p.phone);
-  setText("#linkedinText", p.linkedinLabel);
-  $("#linkedinLink").href = p.linkedin;
-  $("#linkedFooter").href = p.linkedin;
-  $("#emailCta").href = `mailto:${p.email}?subject=${encodeURIComponent(p.emailSubject)}`;
-  $("#emailLink").href = `mailto:${p.email}`;
-  $("#phoneLink").href = p.phoneHref;
-  $("#year").textContent = new Date().getFullYear();
+$("#solutions").innerHTML=portfolio.solutions.map((s,i)=>`
+ <article class="solution reveal"><span class="num">${esc(s.number)} / 04</span><h3>${esc(s.title)}</h3><p>${esc(s.provide)}</p>
+ <div class="deliverables">${s.deliverables.map(x=>`<span>${esc(x)}</span>`).join("")}</div></article>`).join("");
 
-  $("#metrics").innerHTML = portfolio.metrics.map((m,i)=>`
-    <article class="metric reveal"><div class="metric-value">${safe(m.value)}</div>
-    <div class="metric-label">${safe(m.label)}</div><div class="metric-detail">${safe(m.detail)}</div></article>`).join("");
+const other=portfolio.projects.filter(x=>x.number!=="01");
+$("#otherProjects").innerHTML=other.map((x,i)=>`
+ <article class="project-row reveal" role="button" tabindex="0" data-project="${portfolio.projects.indexOf(x)}"><span class="num">0${i+2}</span><h4>${esc(x.name)}</h4><p>${esc(x.description)}</p><span class="arrow">↗</span></article>`).join("");
 
-  $("#projects").innerHTML = portfolio.projects.map((project,i)=>`
-    <article class="project-card reveal">
-      <div class="project-top"><span class="project-no">${safe(project.number)} / 04</span><span class="project-type">${safe(project.type)}</span></div>
-      <h3>${safe(project.name)}</h3><p>${safe(project.description)}</p>
-      <div class="project-bottom"><div class="tags">${project.stack.slice(0,3).map(t=>`<span class="tag">${safe(t)}</span>`).join("")}</div>
-      <button class="project-open" data-project="${i}">${safe(project.cta)} <span>↗</span></button></div>
-    </article>`).join("");
+$("#engagements").innerHTML=portfolio.engagements.map(e=>`
+ <article class="engagement-card reveal"><span>${esc(e.type)}</span><h3>${esc(e.title)}</h3><p>${esc(e.description)}</p></article>`).join("");
 
-  $("#experienceList").innerHTML = portfolio.experience.map(job=>`
-    <article class="job reveal"><div class="job-date">${safe(job.period)}<small>${safe(job.location)}</small></div>
-      <div><h3>${safe(job.role)}</h3><div class="job-company">${safe(job.company)}</div>
-      <div class="job-projects">${safe(job.projects)}</div><ul>${job.points.map(point=>`<li>${safe(point)}</li>`).join("")}</ul></div>
-    </article>`).join("");
+$("#experience").innerHTML=portfolio.experience.map(j=>`
+ <article class="experience-item reveal"><div class="experience-date">${esc(j.period)}<small>${esc(j.location)}</small></div><div><h3>${esc(j.role)}</h3><div class="experience-company">${esc(j.company)}</div><div class="experience-projects">${esc(j.projects)}</div><ul>${j.points.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></div></article>`).join("");
 
-  $("#capabilities").innerHTML = portfolio.capabilities.map((cap,i)=>`
-    <article class="capability reveal"><span class="cap-index">0${i+1} / 04</span><h3>${safe(cap.title)}</h3>
-    <ul>${cap.items.map(item=>`<li>${safe(item)}</li>`).join("")}</ul></article>`).join("");
+$("#languages").innerHTML=portfolio.languages.map(v=>`<span>${esc(v)}</span>`).join("");
+$("#credentials").innerHTML=portfolio.credentials.map(c=>`
+ <article class="credential"><time>${esc(c.date)}</time><div><h4>${esc(c.title)}</h4><p>${esc(c.issuer)} · ${esc(c.detail)}</p></div></article>`).join("");
 
-  $("#languages").innerHTML = `<div class="language-list">${portfolio.languages.map(lang=>`<span>${safe(lang)}</span>`).join("")}</div>`;
-
-  $("#credentials").innerHTML = portfolio.credentials.map(item=>`
-    <article class="credential reveal"><span class="credential-date">${safe(item.date)}</span>
-    <div><h3>${safe(item.title)}</h3><p>${safe(item.issuer)}</p></div><span class="credential-detail">${safe(item.detail)}</span></article>`).join("");
+const dialog=$("#projectDialog");
+function openProject(index){
+ const x=portfolio.projects[index];if(!x)return;
+ $("#dialogBody").innerHTML=`<div class="dialog-content"><span class="label">${esc(x.type)} / CASE STUDY</span><h2>${esc(x.name)}</h2><p>${esc(x.description)}</p>
+ <h3>THE CHALLENGE</h3><p>${esc(x.challenge)}</p><h3>WHAT WAS BUILT</h3><p>${esc(x.approach)}</p>
+ <h3>BUSINESS OUTCOMES</h3><ul>${x.outcomes.map(v=>`<li>${esc(v)}</li>`).join("")}</ul>
+ <h3>TOOLS & TECHNOLOGY</h3><div class="stack">${x.stack.map(v=>`<span>${esc(v)}</span>`).join("")}</div>
+ ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">OPEN LIVE APPLICATION ↗</a>`:""}</div>`;
+ dialog.showModal();
 }
-
-render();
-
-const dialog = $("#caseDialog");
-$("#projects").addEventListener("click", (event) => {
-  const button = event.target.closest("[data-project]");
-  if (!button) return;
-  const project = portfolio.projects[Number(button.dataset.project)];
-  $("#dialogContent").innerHTML = `<div class="dialog-body">
-    <span class="kicker">${safe(project.type)}</span><h2>${safe(project.name)}</h2>
-    <p>${safe(project.description)}</p>
-    <h3>THE CHALLENGE</h3><p>${safe(project.challenge)}</p>
-    <h3>THE APPROACH</h3><p>${safe(project.approach)}</p>
-    <h3>OUTCOMES</h3><ul>${project.outcomes.map(x=>`<li>${safe(x)}</li>`).join("")}</ul>
-    <h3>TOOLS & TECHNOLOGY</h3><div class="tags">${project.stack.map(x=>`<span class="tag">${safe(x)}</span>`).join("")}</div>
-    ${project.url ? `<p><a class="text-link" href="${safe(project.url)}" target="_blank" rel="noopener">Open live application ↗</a></p>` : ""}
-  </div>`;
-  dialog.showModal();
-});
-$("#dialogClose").addEventListener("click",()=>dialog.close());
+$("#otherProjects").addEventListener("click",e=>{const row=e.target.closest("[data-project]");if(row)openProject(Number(row.dataset.project))});
+$("#otherProjects").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("[data-project]")){e.preventDefault();openProject(Number(e.target.dataset.project))}});
+$("#closeDialog").addEventListener("click",()=>dialog.close());
 dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
-
-const toggle = $("#menuToggle"), nav = $("#navLinks");
-toggle.addEventListener("click",()=>{
-  const open = nav.classList.toggle("open");
-  toggle.setAttribute("aria-expanded",String(open));
-  toggle.setAttribute("aria-label",open?"Close navigation":"Open navigation");
-});
-nav.addEventListener("click",e=>{if(e.target.closest("a")){nav.classList.remove("open");toggle.setAttribute("aria-expanded","false")}});
-
-const revealObserver = new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");revealObserver.unobserve(entry.target)}});
-},{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>revealObserver.observe(el));
-
-const progress = $("#progress");
-window.addEventListener("scroll",()=>{
-  const max = document.documentElement.scrollHeight - innerHeight;
-  progress.style.width = `${max>0 ? scrollY/max*100 : 0}%`;
-},{passive:true});
+const nav=$("#nav");$("#menuToggle").addEventListener("click",()=>nav.classList.toggle("open"));
+nav.addEventListener("click",e=>{if(e.target.closest("a"))nav.classList.remove("open")});
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-innerHeight;$("#progress").style.width=`${max>0?scrollY/max*100:0}%`},{passive:true});

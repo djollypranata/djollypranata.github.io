@@ -1,29 +1,21 @@
-# Djolly Pranata — Portfolio
+# Djolly Pranata — Finance Operations Portfolio
 
-A lightweight, responsive static portfolio built with HTML, CSS, and vanilla JavaScript. No framework, build step, database, or paid service is required.
+Light editorial business portfolio focused on measurable outcomes, capabilities, delivery and case studies.
 
 ## Run locally
-Run a local static server (for example, VS Code Live Server) and open its localhost URL. Because the app loads JSON as a JavaScript module, do not preview it by double-clicking the HTML file with a `file://` URL.
+Open `index.html` or use VS Code Live Server.
 
 ## Deploy to Vercel
-1. Create a GitHub repository and upload the contents of this folder.
-2. In Vercel, choose **Add New → Project** and import the repository.
-3. Framework Preset: **Other**.
-4. Build Command: leave empty.
-5. Output Directory: `.` (root).
+1. Push the contents of this folder to GitHub.
+2. Import the repository in Vercel.
+3. Framework Preset: Other.
+4. Build Command: leave blank.
+5. Output Directory: `.`.
 6. Deploy.
 
-You can also use Vercel CLI from this folder: `vercel` and follow the prompts.
+## Maintain
+Edit `data/portfolio.json` for profile details, metrics, solutions, case studies, experience, engagement options, credentials and languages.
+Replace `public/Djolly-Pranata-CV.pdf` when updating the CV.
 
-## Maintain your content
-Edit only `data/portfolio.json` to update:
-- Name, role, intro, email, phone, LinkedIn and availability
-- Metrics and selected projects
-- Experience, capabilities, languages and credentials
-
-Keep the JSON syntax valid (double quotes, commas between items). The CV download is stored at `public/Djolly-Pranata-CV.pdf`; replace that file when you update your CV.
-
-## Notes
-- No portrait was supplied, so the hero uses a custom DP monogram rather than a fabricated headshot.
-- Project details are presented as case studies; only GATE is linked as a live application because that is the only public URL supplied.
-- Motion respects the visitor's reduced-motion accessibility preference.
+## GATE screenshot
+The dashboard screenshot supplied for the portfolio is displayed in `public/images/gate-transactions-redacted.jpg`. Rupiah transaction figures in the right-hand amount column are blurred for confidentiality. The original screenshot is not modified.

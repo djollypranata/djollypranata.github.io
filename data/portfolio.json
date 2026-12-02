@@ -3,9 +3,9 @@
     "name": "Djolly Pranata",
     "fullName": "Djolly Pranata Tjakrapawira",
     "role": "Project Accountant · Finance Operations · Systems Builder",
-    "status": "OPEN TO GLOBAL OPPORTUNITIES",
-    "headline": "I bring financial clarity to complex projects.",
-    "intro": "I’m Djolly Pranata, a Project Accountant and Finance Operations Specialist with 9+ years of experience across major infrastructure and property developments. I combine rigorous project finance, multi-site controls, and practical automation to make financial operations faster, clearer, and more reliable.",
+    "status": "AVAILABLE FOR FINANCE OPERATIONS & SYSTEMS ROLES",
+    "headline": "Finance operations built to perform at scale.",
+    "intro": "For infrastructure, property and multi-site businesses that need tighter cost control, dependable cash visibility, accurate workforce payments and less manual reporting. I design and operate the finance processes and practical systems that make those outcomes possible.",
     "location": "Jakarta, Indonesia",
     "relocation": "Open to international relocation",
     "email": "tjakrapawiradjolly@gmail.com",
@@ -13,29 +13,29 @@
     "phoneHref": "tel:+6285720274340",
     "linkedin": "https://www.linkedin.com/in/djollypranata",
     "linkedinLabel": "linkedin.com/in/djollypranata",
-    "emailSubject": "Opportunity to work together",
+    "emailSubject": "Let's discuss your finance operations needs",
     "footerHeadline": "Let’s make your finance operations work smarter."
   },
   "metrics": [
     {
-      "value": "9+",
-      "label": "Years of experience",
-      "detail": "Project accounting & finance operations"
-    },
-    {
-      "value": "900+",
-      "label": "People supported",
-      "detail": "Peak workforce across HRIS & payroll"
-    },
-    {
       "value": "40%",
-      "label": "Faster reporting prep",
-      "detail": "Through ERP workflow automation"
+      "label": "Less reporting preparation time",
+      "detail": "Centralized data pipelines and automated workflows"
     },
     {
       "value": "30%",
-      "label": "Reporting efficiency gain",
-      "detail": "Across multi-project operations"
+      "label": "Higher reporting efficiency",
+      "detail": "Across multi-project finance operations"
+    },
+    {
+      "value": "900+",
+      "label": "Workforce payroll supported",
+      "detail": "Bi-weekly bank transfers and cash disbursements at peak"
+    },
+    {
+      "value": "0",
+      "label": "Unrecorded bank variances",
+      "detail": "Maintained through daily multi-bank reconciliations"
     }
   ],
   "projects": [
@@ -47,9 +47,9 @@
       "challenge": "Site finance teams across 5+ infrastructure projects relied on fragmented Excel files and manual chat approvals. This created inconsistent Chart of Accounts coding and slowed audit preparation.",
       "approach": "Designed and deployed a centralized web application backed by Google Apps Script and Google Sheets. Added role-based access, multi-level approval routing, bulk A5 petty cash voucher PDF generation, and Working Paper Reports.",
       "outcomes": [
-        "Standardized expense approvals and COA allocation across 5+ active sites.",
-        "Automated bulk A5 voucher generation, removing repetitive formatting work.",
-        "Created a clearer, audit-ready approval trail for project management and auditors."
+        "Standardized expense approvals and Chart of Accounts allocation across 5+ active project sites.",
+        "Automated bulk A5 petty cash voucher PDF generation.",
+        "Created a transparent approval trail and Working Paper Reports for management and audit support."
       ],
       "stack": [
         "Google Apps Script",
@@ -68,8 +68,8 @@
       "challenge": "Printing and physically distributing payslips to up to 900+ workers across dispersed sites consumed administrative time and created avoidable payroll-day queries.",
       "approach": "Built a lightweight Employee Self-Service portal using Google Apps Script, HTML, CSS, and JavaScript, connected to the master payroll ledger. Workers can view itemized earnings, overtime, allowances, deductions, and statutory tax withholdings.",
       "outcomes": [
-        "Removed physical payslip printing and distribution for up to 900+ personnel.",
-        "Made pay components easier for employees to review independently.",
+        "Removed physical payslip printing and manual distribution for up to 900+ personnel.",
+        "Gave workers direct access to itemized bi-weekly pay information.",
         "Used existing Google Workspace infrastructure without recurring SaaS licensing."
       ],
       "stack": [
@@ -89,8 +89,8 @@
       "approach": "Created an HRIS master database integrated with scripted Google Sheets workflows, data validation, PTKP tax logic, and bank-ready bulk transfer exports alongside cash disbursement schedules.",
       "outcomes": [
         "Supported bi-weekly bank transfers and cash disbursements for up to 900+ personnel at peak.",
-        "Reduced manual formula handling across attendance, overtime, allowances, and deductions.",
-        "Aligned HR headcount, project cost allocation, and bank payout files."
+        "Brought attendance, overtime, meal allowances, loan deductions and statutory tax into a unified payroll workflow.",
+        "Aligned HR headcount, project cost allocation and bank payout files."
       ],
       "stack": [
         "Google Sheets Queries",
@@ -109,9 +109,9 @@
       "challenge": "Manual Excel consolidation delayed monthly management reporting and made it harder to compare performance across active project sites.",
       "approach": "Replaced fragmented file exchanges with centralized Google Sheets data pipelines feeding Microsoft Power BI and Looker Studio dashboards for management reporting.",
       "outcomes": [
-        "Cut monthly financial reporting preparation time by 40%.",
+        "Reduced monthly financial reporting preparation time by 40%.",
         "Improved cross-project reporting efficiency by 30%.",
-        "Supported liquidity forecasting and visibility across 5+ active sites."
+        "Supported daily liquidity forecasting and maintained zero unrecorded bank variances in daily multi-bank reconciliations."
       ],
       "stack": [
         "Microsoft Power BI",
@@ -235,5 +235,68 @@
     "English — C1 Advanced",
     "Indonesian — Native",
     "Chinese — Limited Working"
+  ],
+  "solutions": [
+    {
+      "number": "01",
+      "title": "Bring control to project costs",
+      "problem": "Expenses, supplier invoices and project budgets sit across disconnected files and teams.",
+      "provide": "Project cost tracking, budget-versus-actual reviews, COA allocation, invoice verification, accruals and month-end controls.",
+      "deliverables": [
+        "Standardized cost-control structure",
+        "Clearer variance and commitment visibility",
+        "Consistent, audit-ready reporting"
+      ]
+    },
+    {
+      "number": "02",
+      "title": "Make multi-site cash visible",
+      "problem": "Cash positions are difficult to compare when every site reports differently and bank activity is reconciled manually.",
+      "provide": "Cash-flow reporting, liquidity forecasting, daily bank reconciliation, cash-on-hand monitoring and inter-project account controls.",
+      "deliverables": [
+        "Consolidated cash position",
+        "Daily reconciliation discipline",
+        "Better liquidity and idle-cash decisions"
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Make payroll dependable at scale",
+      "problem": "High-volume payroll depends on accurate attendance, overtime, allowances, deductions and employee records.",
+      "provide": "HRIS master data, bi-weekly payroll workflows, attendance and OT reconciliation, statutory deductions, payout files and ESS payslip access.",
+      "deliverables": [
+        "Structured employee master data",
+        "Repeatable payroll checks and processing",
+        "Employee self-service payslip access"
+      ]
+    },
+    {
+      "number": "04",
+      "title": "Replace repetitive work with fit-for-purpose systems",
+      "problem": "Teams lose time to spreadsheet consolidation, chat-based approvals, repeated voucher formatting and manual reporting.",
+      "provide": "Internal ERP workflows, approval routing, automated document generation, Google Apps Script, AppSheet and Power BI / Looker Studio dashboards.",
+      "deliverables": [
+        "Workflow and approval automation",
+        "Centralized reporting pipeline",
+        "Management dashboards and operating visibility"
+      ]
+    }
+  ],
+  "engagements": [
+    {
+      "type": "FOR EMPLOYERS",
+      "title": "Own finance operations end to end",
+      "description": "Join a project or corporate finance team to manage project accounting, cost control, treasury, payroll coordination, closing and reporting with a strong operational-control mindset."
+    },
+    {
+      "type": "FOR PROJECT LEADERS",
+      "title": "Make project performance easier to manage",
+      "description": "Build a consistent view of budgets, actual costs, cash flow, approvals and workforce costs across sites — so project managers can act on reliable information."
+    },
+    {
+      "type": "FOR TEAMS NEEDING BETTER SYSTEMS",
+      "title": "Improve the process before adding more tools",
+      "description": "Map the current workflow, identify bottlenecks, standardize the data and controls, then automate the repeatable work using practical tools that fit the existing environment."
+    }
   ]
 }

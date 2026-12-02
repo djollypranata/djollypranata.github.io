@@ -75,13 +75,62 @@ const dialog=$("#projectDialog");
 function openProject(index){
  const x=portfolio.projects[index];if(!x)return;
  $("#dialogBody").innerHTML=`<div class="dialog-content"><span class="label">${esc(x.type)} / CASE STUDY</span><h2>${esc(x.name)}</h2><p>${esc(x.description)}</p>
- ${x.images?.length?`<div class="modal-gallery">${x.images.map(img=>`<figure><img src="${esc(img.src)}" alt="${esc(img.alt||x.name)}"><figcaption class="mono">${esc(img.caption||"")}</figcaption></figure>`).join("")}</div>`:""}
+ ${x.images?.length?`<div class="modal-gallery">${x.images.map((img,idx)=>`<figure class="zoomable" role="button" tabindex="0" data-lightbox-group="${index}" data-lightbox-index="${idx}"><img src="${esc(img.src)}" alt="${esc(img.alt||x.name)}"><figcaption class="mono">${esc(img.caption||"")}</figcaption></figure>`).join("")}</div>`:""}
  <h3>THE CHALLENGE</h3><p>${esc(x.challenge)}</p><h3>WHAT WAS BUILT</h3><p>${esc(x.approach)}</p>
  <h3>BUSINESS OUTCOMES</h3><ul>${x.outcomes.map(v=>`<li>${esc(v)}</li>`).join("")}</ul>
  <h3>TOOLS & TECHNOLOGY</h3><div class="stack">${x.stack.map(v=>`<span>${esc(v)}</span>`).join("")}</div>
  ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">OPEN LIVE APPLICATION ↗</a>`:""}</div>`;
  dialog.showModal();
 }
+const lb=$("#lightboxDialog");
+let lbImages=[],lbIndex=0,lbTitle="";
+function renderLightbox(){
+ if(!lbImages.length)return;
+ const item=lbImages[lbIndex];
+ $("#lbImg").src=item.src;
+ $("#lbImg").alt=item.alt||item.caption||lbTitle;
+ $("#lbCaption").textContent=item.caption||"";
+ $("#lbTitle").textContent=lbTitle;
+ $("#lbCounter").textContent=`${lbIndex+1} / ${lbImages.length}`;
+ const multi=lbImages.length>1;
+ $("#lbPrev").hidden=!multi;$("#lbNext").hidden=!multi;
+}
+function openLightbox(projectIndex,imageIndex){
+ const x=portfolio.projects[projectIndex];
+ if(!x||!x.images?.length)return;
+ lbImages=x.images;
+ lbTitle=x.name;
+ lbIndex=((imageIndex%lbImages.length)+lbImages.length)%lbImages.length;
+ renderLightbox();
+ if(!lb.open)lb.showModal();
+}
+function stepLightbox(delta){
+ if(lbImages.length<=1)return;
+ lbIndex=(lbIndex+delta+lbImages.length)%lbImages.length;
+ renderLightbox();
+}
+document.addEventListener("click",e=>{
+ const item=e.target.closest("[data-lightbox-group]");
+ if(item)openLightbox(Number(item.dataset.lightboxGroup),Number(item.dataset.lightboxIndex||0));
+});
+document.addEventListener("keydown",e=>{
+ if(lb.open){
+  if(e.key==="ArrowLeft"){e.preventDefault();stepLightbox(-1);}
+  else if(e.key==="ArrowRight"){e.preventDefault();stepLightbox(1);}
+  return;
+ }
+ if((e.key==="Enter"||e.key===" ")&&e.target.matches("[data-lightbox-group]")){
+  e.preventDefault();
+  openLightbox(Number(e.target.dataset.lightboxGroup),Number(e.target.dataset.lightboxIndex||0));
+ }
+});
+$("#lbPrev").addEventListener("click",()=>stepLightbox(-1));
+$("#lbNext").addEventListener("click",()=>stepLightbox(1));
+$("#closeLightbox").addEventListener("click",()=>lb.close());
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+let touchStartX=0;
+lb.addEventListener("touchstart",e=>{touchStartX=e.changedTouches[0]?.clientX||0},{passive:true});
+lb.addEventListener("touchend",e=>{const dx=(e.changedTouches[0]?.clientX||0)-touchStartX;if(Math.abs(dx)>40)stepLightbox(dx<0?1:-1)},{passive:true});
 function openCert(index){
  const c=portfolio.credentials[index];if(!c||!c.preview)return;
  $("#dialogBody").innerHTML=`<div class="dialog-content"><span class="label">VERIFIED CREDENTIAL · ${esc(c.date)}</span><h2>${esc(c.title)}</h2><p>${esc(c.issuer)} · ${esc(c.detail)}</p>

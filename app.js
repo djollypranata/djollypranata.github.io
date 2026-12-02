@@ -6,25 +6,65 @@ $("#status").textContent=p.status;
 $("#year").textContent=new Date().getFullYear();
 $("#contactEmail").href=`mailto:${p.email}?subject=${encodeURIComponent(p.emailSubject||"Opportunity to work together")}`;
 $("#emailText").href=`mailto:${p.email}`;$("#emailText").textContent=p.email;
-$("#phoneText").href=p.phoneHref;$("#phoneText").textContent=p.phone;
-$("#linkedin").href=p.linkedin;$("#linkedinText").href=p.linkedin;
+$("#phoneText").href=p.phoneHref;$("#phoneText").setAttribute("aria-label",`WhatsApp ${p.phone}`);
+$("#headerWa").href=p.phoneHref;$("#heroWa").href=p.phoneHref;
+$("#linkedin").href=p.linkedin;$("#linkedinText").href=p.linkedin;$("#headerIn").href=p.linkedin;$("#heroIn").href=p.linkedin;
+if(window.lottie){
+ const canAnimate=!matchMedia("(prefers-reduced-motion: reduce)").matches;
+ document.querySelectorAll("[data-lottie]").forEach(el=>{
+  window.lottie.loadAnimation({container:el,renderer:"svg",loop:true,autoplay:canAnimate,path:el.dataset.lottie});
+ });
+}
+
+$("#heroRoles").innerHTML=(p.targetRoles||[]).map(r=>`
+ <button type="button" class="role-pill mono" data-role-jump="${esc(r.filter)}">${esc(r.label)}</button>`).join("");
 
 $("#metrics").innerHTML=portfolio.metrics.map(m=>`
  <article class="metric reveal"><strong>${esc(m.value)}</strong><h3>${esc(m.label)}</h3><p>${esc(m.detail)}</p></article>`).join("");
 
-$("#solutions").innerHTML=portfolio.solutions.map((s,i)=>`
- <article class="solution reveal"><span class="num">${esc(s.number)} / 04</span><h3>${esc(s.title)}</h3><p>${esc(s.provide)}</p>
- <div class="deliverables">${s.deliverables.map(x=>`<span>${esc(x)}</span>`).join("")}</div></article>`).join("");
+const roleTabs=[
+ {id:"all",label:"All Capabilities"},
+ {id:"accounting",label:"Accountant & Cost Control"},
+ {id:"treasury",label:"Treasury & Cash"},
+ {id:"payroll",label:"Payroll & HRIS"},
+ {id:"systems",label:"Business Process & BI"},
+ {id:"automation",label:"AI & Automation"}
+];
+let activeRole="all";
+function renderCapabilities(filter){
+ activeRole=filter;
+ $("#roleTabs").innerHTML=roleTabs.map(t=>`
+  <button type="button" class="role-tab mono${t.id===activeRole?" active":""}" role="tab" aria-selected="${t.id===activeRole}" data-tab="${esc(t.id)}">${esc(t.label)}</button>`).join("");
+ const list=activeRole==="all"?portfolio.capabilities:portfolio.capabilities.filter(c=>c.category===activeRole);
+ $("#solutions").innerHTML=list.map(c=>`
+  <article class="solution">
+   <div class="solution-top"><span class="num">${esc(c.number)} / 05</span><span class="role-badge mono">${esc(c.roleTag)}</span></div>
+   <h3>${esc(c.title)}</h3>
+   <p>${esc(c.summary)}</p>
+   <ul class="cap-list">${c.items.map(item=>`<li>${esc(item)}</li>`).join("")}</ul>
+   <div class="deliverables">${c.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+   <button type="button" class="cap-case-btn mono" data-open-case="${Number(c.projectIndex)}">VIEW MATCHING CASE STUDY ↗</button>
+  </article>`).join("");
+}
+renderCapabilities("all");
+$("#roleTabs").addEventListener("click",e=>{const btn=e.target.closest("[data-tab]");if(btn)renderCapabilities(btn.dataset.tab)});
+$("#heroRoles").addEventListener("click",e=>{
+ const btn=e.target.closest("[data-role-jump]");
+ if(!btn)return;
+ renderCapabilities(btn.dataset.roleJump);
+ $("#capabilities")?.scrollIntoView({behavior:"smooth"});
+});
+$("#solutions").addEventListener("click",e=>{const btn=e.target.closest("[data-open-case]");if(btn)openProject(Number(btn.dataset.openCase))});
 
 const other=portfolio.projects.filter(x=>x.number!=="01");
 $("#otherProjects").innerHTML=other.map((x,i)=>`
- <article class="project-row reveal" role="button" tabindex="0" data-project="${portfolio.projects.indexOf(x)}"><span class="num">0${i+2}</span><h4>${esc(x.name)}</h4><p>${esc(x.description)}</p><span class="arrow">↗</span></article>`).join("");
+ <article class="project-row reveal" role="button" tabindex="0" data-project="${portfolio.projects.indexOf(x)}"><span class="num">0${i+2}</span><div><h4>${esc(x.name)}</h4>${x.impact?`<span class="project-impact mono">${esc(x.impact)}</span>`:""}</div><p>${esc(x.description)}</p><span class="arrow">↗</span></article>`).join("");
 
 $("#engagements").innerHTML=portfolio.engagements.map(e=>`
  <article class="engagement-card reveal"><span>${esc(e.type)}</span><h3>${esc(e.title)}</h3><p>${esc(e.description)}</p></article>`).join("");
 
 $("#experience").innerHTML=portfolio.experience.map(j=>`
- <article class="experience-item reveal"><div class="experience-date">${esc(j.period)}<small>${esc(j.location)}</small></div><div><h3>${esc(j.role)}</h3><div class="experience-company">${esc(j.company)}</div><div class="experience-projects">${esc(j.projects)}</div><ul>${j.points.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></div></article>`).join("");
+ <article class="experience-item reveal"><div class="experience-date">${esc(j.period)}<small>${esc(j.location)}</small></div><div><h3>${esc(j.role)}</h3><div class="experience-company">${esc(j.company)}</div><div class="experience-projects">${esc(j.projects)}</div>${j.tags?`<div class="exp-tags">${j.tags.map(t=>`<span class="mono">${esc(t)}</span>`).join("")}</div>`:""}<ul>${j.points.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></div></article>`).join("");
 
 $("#languages").innerHTML=portfolio.languages.map(v=>`<span>${esc(v)}</span>`).join("");
 $("#credentials").innerHTML=portfolio.credentials.map((c,i)=>c.preview?`

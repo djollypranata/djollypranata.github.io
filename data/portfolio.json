@@ -2,15 +2,24 @@
   "profile": {
     "name": "Djolly Pranata",
     "fullName": "Djolly Pranata Tjakrapawira",
-    "role": "Project Accountant · Finance Operations · Systems Builder",
-    "status": "AVAILABLE FOR FINANCE OPERATIONS & SYSTEMS ROLES",
+    "role": "Project Accountant · Finance Operations · Process & AI Automation",
+    "status": "AVAILABLE FOR ON-SITE · HYBRID · REMOTE · GLOBAL RELOCATION",
+    "targetRoles": [
+      { "label": "Accountant", "filter": "accounting" },
+      { "label": "Finance Operations", "filter": "all" },
+      { "label": "Payroll & HRIS", "filter": "payroll" },
+      { "label": "Treasury & Cash", "filter": "treasury" },
+      { "label": "Business Process Consultant", "filter": "systems" },
+      { "label": "AI Automation", "filter": "automation" },
+      { "label": "Finance Systems & BI", "filter": "systems" }
+    ],
     "headline": "Finance operations built to perform at scale.",
     "intro": "For infrastructure, property and multi-site businesses that need tighter cost control, dependable cash visibility, accurate workforce payments and less manual reporting. I design and operate the finance processes and practical systems that make those outcomes possible.",
     "location": "Jakarta, Indonesia",
     "relocation": "Open to international relocation",
     "email": "tjakrapawiradjolly@gmail.com",
     "phone": "+62 857-2027-4340",
-    "phoneHref": "tel:+6285720274340",
+    "phoneHref": "http://wa.me/6285720274340",
     "linkedin": "https://www.linkedin.com/in/djollypranata",
     "linkedinLabel": "linkedin.com/in/djollypranata",
     "emailSubject": "Let's discuss your finance operations needs",
@@ -78,7 +87,8 @@
         "Google Sheets HRIS"
       ],
       "url": "",
-      "cta": "Case study"
+      "cta": "Case study",
+      "impact": "900+ WORKERS · ZERO SAAS COST"
     },
     {
       "number": "03",
@@ -99,7 +109,8 @@
         "Bank MCM export"
       ],
       "url": "",
-      "cta": "Case study"
+      "cta": "Case study",
+      "impact": "BI-WEEKLY · 900+ PERSONNEL"
     },
     {
       "number": "04",
@@ -119,7 +130,8 @@
         "Google Sheets data pipelines"
       ],
       "url": "",
-      "cta": "Case study"
+      "cta": "Case study",
+      "impact": "-40% PREP TIME · +30% EFFICIENCY"
     }
   ],
   "experience": [
@@ -129,6 +141,7 @@
       "role": "Project Accountant & Finance Operations",
       "location": "North Jakarta, Indonesia",
       "projects": "New Priok Container Terminal 1 · Jakarta–Bandung High-Speed Railway · PIK Golf Island · PIK 2 Bridges · Meikarta",
+      "tags": ["4 Finance Staff Supervised", "Expatriate PM Reporting", "5+ Major Sites", "900+ Payroll Ops"],
       "points": [
         "Manage project accounting, cost control, and cash flow reporting across 5+ major infrastructure and property developments, reporting directly to expatriate Project Managers.",
         "Supervise up to 4 site finance staff and oversee daily bank reconciliations, liquidity forecasting, and cash monitoring.",
@@ -142,6 +155,7 @@
       "role": "Project Accountant (Multi-Site Projects)",
       "location": "Greater Jakarta & Bandung, Indonesia",
       "projects": "Jakarta–Bandung High-Speed Railway · Meikarta · PIK 2 Bridges · PIK Golf Island",
+      "tags": ["3 Staff Mentored", "HRIS Built From Scratch", "Audit & Tax Compliance"],
       "points": [
         "Monitored multi-site cash flow and prepared structured financial reports for management and external stakeholders.",
         "Verified site expenses, supplier invoices, and reimbursement claims against project budgets and Chart of Accounts allocations.",
@@ -155,6 +169,7 @@
       "role": "Junior Accounting & Finance Officer",
       "location": "Jakarta, Indonesia",
       "projects": "Oil & Gas Outsourcing Multi-Site Projects",
+      "tags": ["Oil & Gas Multi-Site", "Internal Controls", "Month & Year-End Closing"],
       "points": [
         "Compiled multi-site financial data into monthly, quarterly, and annual management reports.",
         "Recorded project expenses under internal control procedures, reconciled project accounts, and supported month-end and year-end closing."
@@ -163,40 +178,79 @@
   ],
   "capabilities": [
     {
-      "title": "Project Accounting & Cost Control",
+      "number": "01",
+      "category": "accounting",
+      "roleTag": "ACCOUNTANT & COST CONTROL",
+      "title": "Project Accounting, Closing & Tax Compliance",
+      "summary": "End-to-end cost control, COA allocation, monthly accruals, AR collections, and audit-ready financial statements across 5+ active project sites.",
       "items": [
-        "Multi-project cost tracking, budgeting & forecasting",
-        "Cost variance analysis, allocation & accruals",
-        "Supplier invoice and vendor contract verification",
-        "AR collections and period-end closing"
-      ]
+        "Multi-project cost tracking, budgeting & variance analysis",
+        "Supplier invoice, vendor contract & reimbursement verification",
+        "Monthly accruals, AR collections & period-end closing",
+        "Corporate/statutory tax compliance (Brevet A & B) & audit support"
+      ],
+      "tools": ["PSAK / Internal Controls", "COA & Accruals", "IAI Brevet A & B", "ISO 9001:2015 Auditor"],
+      "projectIndex": 0
     },
     {
-      "title": "Treasury & Cash Control",
+      "number": "02",
+      "category": "treasury",
+      "roleTag": "TREASURY & CASH CONTROL",
+      "title": "Multi-Site Cash Flow, Liquidity & Daily Bank Recon",
+      "summary": "Consolidated cash visibility and daily reconciliation discipline across project bank accounts with zero unrecorded bank variances.",
       "items": [
-        "Multi-site cash flow reporting",
-        "Liquidity forecasting and cash monitoring",
-        "Daily bank statement reconciliations",
-        "Inter-project account reconciliations"
-      ]
+        "Daily multi-bank statement reconciliations (0 unrecorded variances)",
+        "Multi-site cash flow reporting & liquidity forecasting",
+        "Cash-on-hand monitoring & idle-cash minimization",
+        "Inter-project account reconciliations & disbursement control"
+      ],
+      "tools": ["Daily Bank Recon", "Liquidity Forecasting", "Multi-Bank Controls", "Cash Flow BI"],
+      "projectIndex": 3
     },
     {
-      "title": "Payroll & HRIS Operations",
+      "number": "03",
+      "category": "payroll",
+      "roleTag": "PAYROLL & HRIS OPERATIONS",
+      "title": "900+ Workforce HRIS & Bi-Weekly Payroll Engine",
+      "summary": "High-volume payroll coordination, HRIS master data integrity, statutory tax deductions, bank payout files, and self-service digital payslips.",
       "items": [
-        "HRIS master database setup and maintenance",
-        "Bi-weekly payroll for 900+ personnel",
-        "Attendance, overtime, meal and loan reconciliation",
-        "Statutory deductions and ESS payslip portals"
-      ]
+        "Unified HRIS employee master database setup & governance",
+        "Bi-weekly bank transfers & cash disbursements for 900+ personnel",
+        "Attendance, overtime, meal allowance & loan reconciliation",
+        "Statutory income tax deductions & Worker ESS digital payslip portal"
+      ],
+      "tools": ["900+ HRIS Master DB", "Bank MCM Payout Export", "PTKP / PPh Logic", "ESS Web Portal"],
+      "projectIndex": 2
     },
     {
-      "title": "Finance Systems & BI",
+      "number": "04",
+      "category": "systems",
+      "roleTag": "BUSINESS PROCESS CONSULTANT & BI",
+      "title": "Finance Process Redesign, Internal ERP & Executive BI",
+      "summary": "Diagnosing manual bottlenecks first, standardizing controls, and building centralized data pipelines and executive dashboards.",
       "items": [
-        "Custom internal ERP workflow design",
-        "Google Apps Script and AppSheet automation",
-        "Microsoft Power BI and Looker Studio",
-        "Advanced Excel and Google Sheets"
-      ]
+        "Finance business process mapping & internal control standardization",
+        "Custom internal multi-project expense & approval ERP (GATE®)",
+        "Interactive cost & cash dashboards in Power BI & Looker Studio",
+        "Cut monthly reporting prep by 40% & raised efficiency by 30%"
+      ],
+      "tools": ["Microsoft Power BI", "Looker Studio", "Custom Internal ERP", "Advanced Excel & Sheets"],
+      "projectIndex": 3
+    },
+    {
+      "number": "05",
+      "category": "automation",
+      "roleTag": "AI & WORKFLOW AUTOMATION",
+      "title": "AI Agents, Apps Script & Zero-Bloat Workflow Automation",
+      "summary": "Turning fragmented spreadsheets and chat approvals into automated, role-based web workflows and AI-assisted finance pipelines.",
+      "items": [
+        "Role-based approval routing & automated PDF voucher generation",
+        "Google Apps Script & AppSheet workflow automation",
+        "AI Agent & automation design for finance & operations teams",
+        "Production web apps on existing Google Workspace (zero SaaS bloat)"
+      ],
+      "tools": ["Google Apps Script", "AppSheet", "AI Agent Workflows", "Google AI Studio"],
+      "projectIndex": 0
     }
   ],
   "credentials": [
@@ -300,19 +354,19 @@
   ],
   "engagements": [
     {
-      "type": "FOR EMPLOYERS",
-      "title": "Own finance operations end to end",
-      "description": "Join a project or corporate finance team to manage project accounting, cost control, treasury, payroll coordination, closing and reporting with a strong operational-control mindset."
+      "type": "DAY-ONE OWNERSHIP",
+      "title": "Step in & run complex finance ops end to end",
+      "description": "9+ years owning project accounting, cost control, treasury, bi-weekly 900+ payroll, month-end closing, and supervising up to 4 site finance staff while reporting directly in English to expatriate Project Managers."
     },
     {
-      "type": "FOR PROJECT LEADERS",
-      "title": "Make project performance easier to manage",
-      "description": "Build a consistent view of budgets, actual costs, cash flow, approvals and workforce costs across sites — so project managers can act on reliable information."
+      "type": "CONTROL & AUDIT DISCIPLINE",
+      "title": "Zero variance mindset across multi-site accounts",
+      "description": "Enforce daily multi-bank reconciliations, Chart of Accounts consistency, vendor invoice verification, and statutory tax & ISO 9001:2015 internal audit readiness across every site."
     },
     {
-      "type": "FOR TEAMS NEEDING BETTER SYSTEMS",
-      "title": "Improve the process before adding more tools",
-      "description": "Map the current workflow, identify bottlenecks, standardize the data and controls, then automate the repeatable work using practical tools that fit the existing environment."
+      "type": "PROCESS & AI AUTOMATION",
+      "title": "Fix the bottleneck, then automate the workflow",
+      "description": "Instead of adding expensive tools over broken spreadsheets, I standardize the operating process first and build fit-for-purpose ERPs, Apps Script workflows, AI automations, and Power BI dashboards."
     }
   ]
 }

@@ -2,16 +2,41 @@
   "profile": {
     "name": "Djolly Pranata",
     "fullName": "Djolly Pranata Tjakrapawira",
-    "role": "Project Accountant · Finance Operations · Process & AI Automation",
-    "status": "AVAILABLE FOR ON-SITE · HYBRID · REMOTE · GLOBAL RELOCATION",
+    "role": "Senior Project Accountant · Finance & Payroll Operations · International Relocation",
+    "status": "OPEN TO INTERNATIONAL RELOCATION · VISA SPONSORSHIP",
     "targetRoles": [
-      { "label": "Accountant", "filter": "accounting" },
-      { "label": "Finance Operations", "filter": "all" },
-      { "label": "Payroll & HRIS", "filter": "payroll" },
-      { "label": "Treasury & Cash", "filter": "treasury" },
-      { "label": "Business Process Consultant", "filter": "systems" },
-      { "label": "AI Automation", "filter": "automation" },
-      { "label": "Finance Systems & BI", "filter": "systems" }
+      {
+        "label": "Senior Project Accountant",
+        "filter": "accounting"
+      },
+      {
+        "label": "Accountant",
+        "filter": "accounting"
+      },
+      {
+        "label": "Finance Operations",
+        "filter": "all"
+      },
+      {
+        "label": "Payroll & HRIS",
+        "filter": "payroll"
+      },
+      {
+        "label": "Treasury & Cash",
+        "filter": "treasury"
+      },
+      {
+        "label": "Business Process Consultant",
+        "filter": "systems"
+      },
+      {
+        "label": "AI Automation",
+        "filter": "automation"
+      },
+      {
+        "label": "Finance Systems & BI",
+        "filter": "systems"
+      }
     ],
     "headline": "Finance operations built to perform at scale.",
     "intro": "For infrastructure, property and multi-site businesses that need tighter cost control, dependable cash visibility, accurate workforce payments and less manual reporting. I design and operate the finance processes and practical systems that make those outcomes possible.",
@@ -27,14 +52,14 @@
   },
   "metrics": [
     {
-      "value": "40%",
-      "label": "Less reporting preparation time",
-      "detail": "Centralized data pipelines and automated workflows"
+      "value": "75%",
+      "label": "Less month-end closing preparation time",
+      "detail": "From 4 to 1 person-day across 5+ active projects"
     },
     {
-      "value": "30%",
-      "label": "Higher reporting efficiency",
-      "detail": "Across multi-project finance operations"
+      "value": "83%",
+      "label": "Reduced payroll execution staffing",
+      "detail": "From 12 to 2 staff for up to 900+ personnel"
     },
     {
       "value": "900+",
@@ -167,29 +192,36 @@
     {
       "period": "Sep 2022 – Present",
       "company": "PT Geotekindo (Geoharbour Group)",
-      "role": "Project Accountant & Finance Operations",
+      "role": "Project Accountant & Finance Operations Lead (Promoted from Site Project Accountant)",
       "location": "North Jakarta, Indonesia",
       "projects": "New Priok Container Terminal 1 · Jakarta–Bandung High-Speed Railway · PIK Golf Island · PIK 2 Bridges · Meikarta",
-      "tags": ["4 Finance Staff Supervised", "Expatriate PM Reporting", "5+ Major Sites", "900+ Payroll Ops"],
+      "tags": [
+        "11+ Years Experience",
+        "4 Finance Staff Supervised",
+        "Expatriate PM Reporting",
+        "5+ Major Infrastructure Sites"
+      ],
       "points": [
-        "Manage project accounting, cost control, and cash flow reporting across 5+ major infrastructure and property developments, reporting directly to expatriate Project Managers.",
-        "Supervise up to 4 site finance staff and oversee daily bank reconciliations, liquidity forecasting, and cash monitoring.",
-        "Administer unified HRIS and bi-weekly payroll operations for up to 900+ personnel at peak.",
-        "Build finance tools and BI dashboards, contributing to 40% faster monthly reporting preparation and 30% higher cross-project reporting efficiency."
+        "Cut monthly month-end closing preparation time by 75% (from 4 to 1 person-day) across 5+ active soil improvement projects by standardizing GL reconciliations and multi-project reporting templates.",
+        "Reduced bi-weekly payroll execution staffing by 83% (from 12 to 2 staff) for up to 900+ project workers by consolidating 14 separate site Excel files into one unified HRIS master database with Google Apps Script.",
+        "Maintained zero unrecorded variances across daily bank reconciliations and site cash-on-hand controls while managing liquidity forecasting and three-way vendor invoice verification.",
+        "Built an internal expense and approval web application (gate-app.ai.studio) alongside interactive Power BI and Looker Studio dashboards for real-time project cost tracking."
       ]
     },
     {
-      "period": "Apr 2017 – Sep 2023",
+      "period": "Apr 2017 – Sep 2022",
       "company": "PT Geotekindo (Geoharbour Group)",
-      "role": "Project Accountant (Multi-Site Projects)",
+      "role": "Project Accountant (Site Finance & Cost Control)",
       "location": "Greater Jakarta & Bandung, Indonesia",
       "projects": "Jakarta–Bandung High-Speed Railway · Meikarta · PIK 2 Bridges · PIK Golf Island",
-      "tags": ["3 Staff Mentored", "HRIS Built From Scratch", "Audit & Tax Compliance"],
+      "tags": [
+        "3 Staff Mentored",
+        "HRIS Built From Scratch",
+        "Audit & Tax Compliance"
+      ],
       "points": [
-        "Monitored multi-site cash flow and prepared structured financial reports for management and external stakeholders.",
-        "Verified site expenses, supplier invoices, and reimbursement claims against project budgets and Chart of Accounts allocations.",
-        "Built a project HRIS database and standardized financial reporting templates and data validation rules across sites.",
-        "Mentored up to 3 site finance staff and supported audits and statutory tax compliance."
+        "Eliminated manual payroll calculation errors across 4 major geotechnical infrastructure projects (Jakarta–Bandung High-Speed Railway, Meikarta, PIK 2, PIK Golf Island) by deploying a standardized Google Sheets payroll database with automated data validation.",
+        "Sustained uninterrupted site liquidity and budget compliance by executing site-level cash flow tracking, supplier contract verification, and financial compilation while supervising up to 3 site finance staff."
       ]
     },
     {
@@ -198,7 +230,11 @@
       "role": "Junior Accounting & Finance Officer",
       "location": "Jakarta, Indonesia",
       "projects": "Oil & Gas Outsourcing Multi-Site Projects",
-      "tags": ["Oil & Gas Multi-Site", "Internal Controls", "Month & Year-End Closing"],
+      "tags": [
+        "Oil & Gas Multi-Site",
+        "Internal Controls",
+        "Month & Year-End Closing"
+      ],
       "points": [
         "Compiled multi-site financial data into monthly, quarterly, and annual management reports.",
         "Recorded project expenses under internal control procedures, reconciled project accounts, and supported month-end and year-end closing."
@@ -218,7 +254,12 @@
         "Monthly accruals, AR collections & period-end closing",
         "Corporate/statutory tax compliance (Brevet A & B) & audit support"
       ],
-      "tools": ["PSAK / Internal Controls", "COA & Accruals", "IAI Brevet A & B", "ISO 9001:2015 Auditor"],
+      "tools": [
+        "PSAK / Internal Controls",
+        "COA & Accruals",
+        "IAI Brevet A & B",
+        "ISO 9001:2015 Auditor"
+      ],
       "projectIndex": 0
     },
     {
@@ -233,7 +274,12 @@
         "Cash-on-hand monitoring & idle-cash minimization",
         "Inter-project account reconciliations & disbursement control"
       ],
-      "tools": ["Daily Bank Recon", "Liquidity Forecasting", "Multi-Bank Controls", "Cash Flow BI"],
+      "tools": [
+        "Daily Bank Recon",
+        "Liquidity Forecasting",
+        "Multi-Bank Controls",
+        "Cash Flow BI"
+      ],
       "projectIndex": 3
     },
     {
@@ -248,7 +294,12 @@
         "Attendance, overtime, meal allowance & loan reconciliation",
         "Statutory income tax deductions & Worker ESS digital payslip portal"
       ],
-      "tools": ["900+ HRIS Master DB", "Bank MCM Payout Export", "PTKP / PPh Logic", "ESS Web Portal"],
+      "tools": [
+        "900+ HRIS Master DB",
+        "Bank MCM Payout Export",
+        "PTKP / PPh Logic",
+        "ESS Web Portal"
+      ],
       "projectIndex": 1
     },
     {
@@ -263,7 +314,12 @@
         "Interactive cost & cash dashboards in Power BI & Looker Studio",
         "Cut monthly reporting prep by 40% & raised efficiency by 30%"
       ],
-      "tools": ["Microsoft Power BI", "Looker Studio", "Custom Internal ERP", "Advanced Excel & Sheets"],
+      "tools": [
+        "Microsoft Power BI",
+        "Looker Studio",
+        "Custom Internal ERP",
+        "Advanced Excel & Sheets"
+      ],
       "projectIndex": 3
     },
     {
@@ -278,7 +334,12 @@
         "AI Agent & automation design for finance & operations teams",
         "Production web apps on existing Google Workspace (zero SaaS bloat)"
       ],
-      "tools": ["Google Apps Script", "AppSheet", "AI Agent Workflows", "Google AI Studio"],
+      "tools": [
+        "Google Apps Script",
+        "AppSheet",
+        "AI Agent Workflows",
+        "Google AI Studio"
+      ],
       "projectIndex": 0
     }
   ],
@@ -385,7 +446,7 @@
     {
       "type": "DAY-ONE OWNERSHIP",
       "title": "Step in & run complex finance ops end to end",
-      "description": "9+ years owning project accounting, cost control, treasury, bi-weekly 900+ payroll, month-end closing, and supervising up to 4 site finance staff while reporting directly in English to expatriate Project Managers."
+      "description": "11+ years owning project accounting, cost control, treasury, bi-weekly 900+ payroll, month-end closing, and supervising up to 4 site finance staff while reporting directly in English to expatriate Project Managers."
     },
     {
       "type": "CONTROL & AUDIT DISCIPLINE",

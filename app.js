@@ -132,10 +132,10 @@ let touchStartX=0;
 lb.addEventListener("touchstart",e=>{touchStartX=e.changedTouches[0]?.clientX||0},{passive:true});
 lb.addEventListener("touchend",e=>{const dx=(e.changedTouches[0]?.clientX||0)-touchStartX;if(Math.abs(dx)>40)stepLightbox(dx<0?1:-1)},{passive:true});
 function openCert(index){
- const c=portfolio.credentials[index];if(!c||!c.preview)return;
+ const c=portfolio.credentials[index];if(!c||(!c.preview&&!c.gallery?.length))return;
+ const items=c.gallery?.length?c.gallery:[{label:"",preview:c.preview,pdf:c.pdf}];
  $("#dialogBody").innerHTML=`<div class="dialog-content"><span class="label">VERIFIED CREDENTIAL · ${esc(c.date)}</span><h2>${esc(c.title)}</h2><p>${esc(c.issuer)} · ${esc(c.detail)}</p>
- <div class="cert-preview-wrap"><img class="cert-preview-img" src="${esc(c.preview)}" alt="${esc(c.title)} certificate preview"></div>
- ${c.pdf?`<a href="${esc(c.pdf)}" target="_blank" rel="noopener">OPEN ORIGINAL PDF ↗</a>`:""}</div>`;
+ ${items.map(it=>`<div class="cert-preview-wrap">${it.label?`<div class="cert-sublabel mono">${esc(it.label)}</div>`:""}<img class="cert-preview-img" src="${esc(it.preview)}" alt="${esc(it.label||c.title)} certificate preview">${it.pdf?`<a href="${esc(it.pdf)}" target="_blank" rel="noopener">OPEN ORIGINAL PDF ↗</a>`:""}</div>`).join("")}</div>`;
  dialog.showModal();
 }
 $("#otherProjects").addEventListener("click",e=>{const row=e.target.closest("[data-project]");if(row)openProject(Number(row.dataset.project))});

@@ -2,11 +2,11 @@
   "profile": {
     "name": "Djolly Pranata",
     "fullName": "Djolly Pranata Tjakrapawira",
-    "role": "Senior Project Accountant · Finance & Payroll Operations · International Relocation",
-    "status": "OPEN TO INTERNATIONAL RELOCATION · VISA SPONSORSHIP",
+    "role": "Project Accountant & Finance Operations Lead · Finance & Payroll Operations · International Relocation",
+    "status": "OPEN TO INTERNATIONAL RELOCATION · REQUIRES VISA SPONSORSHIP",
     "targetRoles": [
       {
-        "label": "Senior Project Accountant",
+        "label": "Project Accountant & Finance Operations Lead",
         "filter": "accounting"
       },
       {
@@ -150,7 +150,7 @@
       "name": "900+ Workforce HRIS & Bi-Weekly Payroll",
       "description": "A unified employee master database and payroll workflow coordinating attendance, overtime, allowances, deductions, and bank-ready payout files.",
       "challenge": "Bi-weekly payroll for a fluctuating workforce of up to 900+ people required accurate reconciliation across multiple sites and employee pay components.",
-      "approach": "Merged 14 separate payroll Excel files into one Google Sheets and Apps Script pipeline with standardized reporting templates, data validation, PTKP tax logic, and bank-ready bulk transfer exports alongside an online payslip portal.",
+      "approach": "Merged 14 separate payroll Excel files into one Google Sheets and Apps Script pipeline with standardized reporting templates, data validation, statutory income tax withholding (PTKP) logic, and bank-ready bulk transfer exports alongside an online payslip portal.",
       "outcomes": [
         "Cut monthly closing preparation by 75% (from 4 person-days to 1) by unifying 14 payroll files into one automated system.",
         "Moved worker pay from cash and paper payslips to bank transfers and an online portal, reducing payroll-day staffing from 12 people to 2.",
@@ -175,7 +175,7 @@
       "approach": "Replaced fragmented file exchanges with centralized Google Sheets data pipelines feeding Microsoft Power BI and Looker Studio dashboards for management reporting.",
       "outcomes": [
         "Gave Project Managers live visibility of site cash on hand, cost performance, and budget vs. actual variances.",
-        "Cut monthly financial closing preparation from 4 person-days to 1 (75% faster prep & 30% higher cross-project reporting efficiency).",
+        "Cut monthly financial closing preparation from 4 person-days to 1 (75% faster) by standardizing multi-site reporting templates.",
         "Supported daily liquidity forecasting and maintained zero unrecorded bank variances in daily multi-bank reconciliations."
       ],
       "stack": [
@@ -185,7 +185,7 @@
       ],
       "url": "",
       "cta": "Case study",
-      "impact": "-40% PREP TIME · +30% EFFICIENCY"
+      "impact": "75% FASTER CLOSING · 4 → 1 PERSON-DAY"
     }
   ],
   "experience": [
@@ -256,13 +256,13 @@
         "Multi-project cost tracking, budgeting & budget vs. actual variance analysis",
         "Three-way matching (PO, delivery receipt & supplier invoice) & vendor contract checks",
         "Accounts Payable (AP), Accounts Receivable (AR) collections, accruals & month/year-end closing",
-        "General ledger reconciliations, corporate tax compliance (Brevet A & B) & audit support"
+        "General ledger reconciliations, corporate tax compliance (certified in Indonesian Brevet A & B tax course) & audit support"
       ],
       "tools": [
         "Xero (Certified L1 & L2)",
         "Three-Way Matching",
-        "PSAK / Internal Controls",
-        "IAI Brevet A & B",
+        "PSAK (Indonesian GAAP) / Internal Controls",
+        "Corporate tax compliance (Brevet A & B)",
         "ISO 9001:2015 Auditor"
       ],
       "projectIndex": 0
@@ -301,8 +301,8 @@
       ],
       "tools": [
         "900+ HRIS Master DB",
-        "Bank MCM Payout Export",
-        "PTKP / PPh Logic",
+        "Bank bulk payout export (MCM)",
+        "Statutory income tax withholding (PTKP / PPh 21) logic",
         "ESS Web Portal"
       ],
       "projectIndex": 1

@@ -78,7 +78,7 @@ const dialog=$("#projectDialog");
 function openProject(index){
  const x=portfolio.projects[index];if(!x)return;
  $("#dialogBody").innerHTML=`<div class="dialog-content"><span class="label">${esc(x.type)} / CASE STUDY</span><h2>${esc(x.name)}</h2><p>${esc(x.description)}</p>
- ${x.images?.length?`<div class="modal-gallery">${x.images.map((img,idx)=>`<figure class="zoomable" role="button" tabindex="0" data-lightbox-group="${index}" data-lightbox-index="${idx}"><img src="${esc(img.src)}"${dimAttr(img.src)} alt="${esc(img.alt||x.name)}"><figcaption class="mono">${esc(img.caption||"")}</figcaption></figure>`).join("")}</div>`:""}
+ ${x.images?.length?`<div class="modal-gallery">${x.images.map((img,idx)=>`<figure class="zoomable" role="button" tabindex="0" data-lightbox-group="${index}" data-lightbox-index="${idx}"><img src="${esc(img.src)}" srcset="${esc(img.src)} 1917w" sizes="(max-width:760px) 90vw, 1200px"${dimAttr(img.src)} alt="${esc(img.alt||x.name)}"><figcaption class="mono">${esc(img.caption||"")}</figcaption></figure>`).join("")}</div>`:""}
  <h3>THE CHALLENGE</h3><p>${esc(x.challenge)}</p><h3>WHAT WAS BUILT</h3><p>${esc(x.approach)}</p>
  <h3>BUSINESS OUTCOMES</h3><ul>${x.outcomes.map(v=>`<li>${esc(v)}</li>`).join("")}</ul>
  <h3>TOOLS & TECHNOLOGY</h3><div class="stack">${x.stack.map(v=>`<span>${esc(v)}</span>`).join("")}</div>

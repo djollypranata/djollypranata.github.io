@@ -59,7 +59,7 @@
     {
       "value": "83%",
       "label": "Reduced payroll execution staffing",
-      "detail": "From 12 to 2 staff — cash-to-bank payroll and online payslips piloted at Kalibaru for wider adoption"
+      "detail": "From 12 to 2 staff: cash-to-bank payroll and online payslips piloted at Kalibaru for wider adoption"
     },
     {
       "value": "900+",
@@ -76,7 +76,7 @@
     {
       "number": "01",
       "type": "INTERNAL ERP · LIVE",
-      "name": "GATE — Multi-Project Expense & Approval ERP",
+      "name": "GATE: Multi-Project Expense & Approval ERP",
       "description": "A centralized workflow for site expenses, multi-tier approvals, petty cash vouchers, and Working Paper Reports across active project sites.",
       "challenge": "Site finance teams across active projects relied on fragmented Excel files and manual chat approvals. This created inconsistent Chart of Accounts coding and slowed audit preparation.",
       "approach": "Designed and deployed a centralized web application backed by Google Apps Script and Google Sheets. Replaced manual paper approval forms with role-based access, direct attachment review, multi-level approval routing, bulk A5 petty cash voucher PDF generation, Working Paper Reports, and live department cash-on-hand visibility.",
@@ -410,7 +410,7 @@
     },
     {
       "date": "Aug 2026",
-      "title": "Mini Bootcamp: AI Agent & Automation for Non-Tech Professionals — Cohort 2",
+      "title": "Mini Bootcamp: AI Agent & Automation for Non-Tech Professionals, Cohort 2",
       "issuer": "Belajarlagi",
       "detail": "Credential ID: BL-MBAA2-2026071",
       "preview": "/public/images/certificates/belajarlagi-ai-agent-automation-2026.jpg",
@@ -418,7 +418,7 @@
     },
     {
       "date": "Jan 2026",
-      "title": "Power BI Dashboard Building — Batch 9",
+      "title": "Power BI Dashboard Building, Batch 9",
       "issuer": "PT Taalenta Digital Inteleksia",
       "detail": "Credential ID: 60690/SRT-W/TLNT-O/I/2026",
       "preview": "/public/images/certificates/taalenta-power-bi-2026.jpg",
@@ -434,7 +434,7 @@
     },
     {
       "date": "Apr 2022",
-      "title": "EF SET English Certificate — C1 Advanced (62/100)",
+      "title": "EF SET English Certificate: C1 Advanced (62/100)",
       "issuer": "EF Education First",
       "detail": "Credential ID: QZB3As",
       "preview": "/public/images/certificates/efset-english-c1-2022.jpg",
@@ -450,9 +450,9 @@
     }
   ],
   "languages": [
-    "English — C1 Advanced",
-    "Indonesian — Native",
-    "Chinese — Limited Working"
+    "English: C1 Advanced",
+    "Indonesian: Native",
+    "Chinese: Limited Working"
   ],
   "solutions": [
     {
@@ -504,7 +504,7 @@
     {
       "type": "DAY-ONE OWNERSHIP",
       "title": "Step in & run complex finance ops end to end",
-      "description": "9 years in project accounting and 11 years in accounting overall — owning cost control, AP/AR support, treasury, bi-weekly 900+ payroll, month-end closing and audit documents, and supervising up to four site finance staff."
+      "description": "9 years in project accounting and 11 years in accounting overall: owning cost control, AP/AR support, treasury, bi-weekly 900+ payroll, month-end closing and audit documents, and supervising up to four site finance staff."
     },
     {
       "type": "CONTROL & AUDIT DISCIPLINE",

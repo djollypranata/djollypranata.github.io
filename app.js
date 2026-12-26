@@ -45,7 +45,7 @@ function renderCapabilities(filter){
    <p>${esc(c.summary)}</p>
    <ul class="cap-list">${c.items.map(item=>`<li>${esc(item)}</li>`).join("")}</ul>
    <div class="deliverables">${c.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
-   <button type="button" class="cap-case-btn mono" data-open-case="${Number(c.projectIndex)}">VIEW MATCHING CASE STUDY ↗</button>
+   <button type="button" class="cap-case-btn mono" data-open-case="${Number(c.projectIndex)}">VIEW MATCHING CASE STUDY</button>
   </article>`).join("");
 }
 renderCapabilities("all");
@@ -61,7 +61,7 @@ $("#solutions").addEventListener("click",e=>{const btn=e.target.closest("[data-o
 
 const other=portfolio.projects.filter(x=>x.number!=="01"&&x.number!=="02");
 $("#otherProjects").innerHTML=other.map(x=>`
- <article class="project-row reveal" role="button" tabindex="0" data-project="${portfolio.projects.indexOf(x)}"><span class="num">${esc(x.number)}</span><div><h3>${esc(x.name)}</h3>${x.impact?`<span class="project-impact mono">${esc(x.impact)}</span>`:""}</div><p>${esc(x.description)}</p><span class="arrow">↗</span></article>`).join("");
+ <article class="project-row reveal" role="button" tabindex="0" data-project="${portfolio.projects.indexOf(x)}"><span class="num">${esc(x.number)}</span><div><h3>${esc(x.name)}</h3>${x.impact?`<span class="project-impact mono">${esc(x.impact)}</span>`:""}</div><p>${esc(x.description)}</p></article>`).join("");
 
 $("#engagements").innerHTML=portfolio.engagements.map(e=>`
  <article class="engagement-card reveal"><span>${esc(e.type)}</span><h3>${esc(e.title)}</h3><p>${esc(e.description)}</p></article>`).join("");
@@ -71,7 +71,7 @@ $("#experience").innerHTML=portfolio.experience.map(j=>`
 
 $("#languages").innerHTML=portfolio.languages.map(v=>`<span>${esc(v)}</span>`).join("");
 $("#credentials").innerHTML=portfolio.credentials.map((c,i)=>c.preview?`
- <article class="credential has-preview" role="button" tabindex="0" data-cert="${i}"><time>${esc(c.date)}</time><div><h3>${esc(c.title)}</h3><p>${esc(c.issuer)} · ${esc(c.detail)}</p></div><span class="cert-preview-pill mono">PREVIEW ↗</span></article>`:`
+ <article class="credential has-preview" role="button" tabindex="0" data-cert="${i}"><time>${esc(c.date)}</time><div><h3>${esc(c.title)}</h3><p>${esc(c.issuer)} · ${esc(c.detail)}</p></div><span class="cert-preview-pill mono">PREVIEW</span></article>`:`
  <article class="credential"><time>${esc(c.date)}</time><div><h3>${esc(c.title)}</h3><p>${esc(c.issuer)} · ${esc(c.detail)}</p></div></article>`).join("");
 
 const dialog=$("#projectDialog");
@@ -82,7 +82,7 @@ function openProject(index){
  <h3>THE CHALLENGE</h3><p>${esc(x.challenge)}</p><h3>WHAT WAS BUILT</h3><p>${esc(x.approach)}</p>
  <h3>BUSINESS OUTCOMES</h3><ul>${x.outcomes.map(v=>`<li>${esc(v)}</li>`).join("")}</ul>
  <h3>TOOLS & TECHNOLOGY</h3><div class="stack">${x.stack.map(v=>`<span>${esc(v)}</span>`).join("")}</div>
- ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">OPEN LIVE APPLICATION ↗</a>`:""}</div>`;
+ ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">OPEN LIVE APPLICATION</a>`:""}</div>`;
  dialog.showModal();
 }
 const lb=$("#lightboxDialog");
@@ -138,7 +138,7 @@ function openCert(index){
  const c=portfolio.credentials[index];if(!c||(!c.preview&&!c.gallery?.length))return;
  const items=c.gallery?.length?c.gallery:[{label:"",preview:c.preview,pdf:c.pdf}];
  $("#dialogBody").innerHTML=`<div class="dialog-content"><span class="label">VERIFIED CREDENTIAL · ${esc(c.date)}</span><h2>${esc(c.title)}</h2><p>${esc(c.issuer)} · ${esc(c.detail)}</p>
- ${items.map(it=>`<div class="cert-preview-wrap">${it.label?`<div class="cert-sublabel mono">${esc(it.label)}</div>`:""}<img class="cert-preview-img" src="${esc(it.preview)}"${dimAttr(it.preview)} alt="${esc(it.label||c.title)} certificate preview">${it.pdf?`<a href="${esc(it.pdf)}" target="_blank" rel="noopener">OPEN ORIGINAL PDF ↗</a>`:""}</div>`).join("")}</div>`;
+ ${items.map(it=>`<div class="cert-preview-wrap">${it.label?`<div class="cert-sublabel mono">${esc(it.label)}</div>`:""}<img class="cert-preview-img" src="${esc(it.preview)}"${dimAttr(it.preview)} alt="${esc(it.label||c.title)} certificate preview">${it.pdf?`<a href="${esc(it.pdf)}" target="_blank" rel="noopener">OPEN ORIGINAL PDF</a>`:""}</div>`).join("")}</div>`;
  dialog.showModal();
 }
 $("#otherProjects").addEventListener("click",e=>{const row=e.target.closest("[data-project]");if(row)openProject(Number(row.dataset.project))});

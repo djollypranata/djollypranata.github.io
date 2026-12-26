@@ -2,11 +2,11 @@
   "profile": {
     "name": "Djolly Pranata",
     "fullName": "Djolly Pranata Tjakrapawira",
-    "role": "Project Accountant & Finance Operations Lead · Finance & Payroll Operations · International Relocation",
+    "role": "Project Accountant & Finance Operation Lead · Finance & Payroll Operations · International Relocation",
     "status": "OPEN TO INTERNATIONAL RELOCATION · REQUIRES VISA SPONSORSHIP",
     "targetRoles": [
       {
-        "label": "Project Accountant & Finance Operations Lead",
+        "label": "Project Accountant & Finance Operation Lead",
         "filter": "accounting"
       },
       {
@@ -54,12 +54,12 @@
     {
       "value": "75%",
       "label": "Less month-end closing preparation time",
-      "detail": "From 4 to 1 person-day by merging 14 payroll Excel files into 1 Apps Script system"
+      "detail": "From 4 to 1 person-day by combining 14 payroll Excel files into one coded Google Sheets and Apps Script system"
     },
     {
       "value": "83%",
       "label": "Reduced payroll execution staffing",
-      "detail": "From 12 to 2 staff by moving 900+ worker pay to bank transfer & online portal"
+      "detail": "From 12 to 2 staff — cash-to-bank payroll and online payslips piloted at Kalibaru for wider adoption"
     },
     {
       "value": "900+",
@@ -67,9 +67,9 @@
       "detail": "Bi-weekly bank transfers and cash disbursements at peak"
     },
     {
-      "value": "0",
-      "label": "Unrecorded bank variances",
-      "detail": "Maintained through daily multi-bank reconciliations"
+      "value": "4",
+      "label": "Site finance staff supervised",
+      "detail": "Lead role at New Priok Container Port; mentored three project accountants on Jakarta–Bandung High-Speed Railway"
     }
   ],
   "projects": [
@@ -78,10 +78,10 @@
       "type": "INTERNAL ERP · LIVE",
       "name": "GATE — Multi-Project Expense & Approval ERP",
       "description": "A centralized workflow for site expenses, multi-tier approvals, petty cash vouchers, and Working Paper Reports across active project sites.",
-      "challenge": "Site finance teams across 5+ infrastructure projects relied on fragmented Excel files and manual chat approvals. This created inconsistent Chart of Accounts coding and slowed audit preparation.",
+      "challenge": "Site finance teams across active projects relied on fragmented Excel files and manual chat approvals. This created inconsistent Chart of Accounts coding and slowed audit preparation.",
       "approach": "Designed and deployed a centralized web application backed by Google Apps Script and Google Sheets. Replaced manual paper approval forms with role-based access, direct attachment review, multi-level approval routing, bulk A5 petty cash voucher PDF generation, Working Paper Reports, and live department cash-on-hand visibility.",
       "outcomes": [
-        "Replaced paper approval forms and gave Site and Project Managers live visibility of site cash on hand across 5+ active project sites.",
+        "Replaced paper approval forms and gave Site and Project Managers live visibility of site cash on hand across active project sites.",
         "Standardized expense approvals, Chart of Accounts allocation, and bulk A5 petty cash voucher PDF generation.",
         "Created a transparent approval trail and Working Paper Reports for management and audit support."
       ],
@@ -114,7 +114,7 @@
       "challenge": "Printing and physically distributing payslips to up to 900+ workers across dispersed sites consumed administrative time and created avoidable payroll-day queries.",
       "approach": "Built a lightweight Employee Self-Service portal using Google Apps Script, HTML, CSS, and JavaScript, connected to the master payroll ledger. Workers can view itemized earnings, overtime, allowances, deductions, and statutory tax withholdings.",
       "outcomes": [
-        "Moved worker pay from cash and paper payslips to bank transfers and an online portal, cutting payroll-day staffing by 83% (12 people to 2).",
+        "Piloted cash-to-bank payroll and an online payslip portal at Kalibaru, moving worker pay off cash and paper payslips and cutting payroll-day staffing from 12 people to 2.",
         "Removed physical payslip printing and manual distribution for up to 900+ personnel while giving direct itemized pay access.",
         "Used existing Google Workspace infrastructure without recurring SaaS licensing."
       ],
@@ -176,7 +176,7 @@
       "outcomes": [
         "Gave Project Managers live visibility of site cash on hand, cost performance, and budget vs. actual variances.",
         "Cut monthly financial closing preparation from 4 person-days to 1 (75% faster) by standardizing multi-site reporting templates.",
-        "Supported daily liquidity forecasting and maintained zero unrecorded bank variances in daily multi-bank reconciliations."
+        "Supported daily liquidity forecasting and bank reconciliation across project bank accounts."
       ],
       "stack": [
         "Microsoft Power BI",
@@ -190,42 +190,72 @@
   ],
   "experience": [
     {
-      "period": "Sep 2022 – Present",
+      "period": "Oct 2023 – Present",
       "company": "PT Geotekindo (Geoharbour Group)",
-      "role": "Project Accountant & Finance Operations Lead",
-      "location": "Jakarta & Bandung, Indonesia",
-      "projects": "New Priok Container Terminal 1 · Jakarta–Bandung High-Speed Railway · PIK Golf Island · PIK 2 Bridges · Meikarta",
+      "role": "Project Accountant & Finance Operation Lead",
+      "location": "North Jakarta, Indonesia",
+      "projects": "New Priok Container Port · Ground improvement",
       "tags": [
-        "11 Years Experience",
-        "4 Finance Staff Supervised",
-        "Expatriate PM Reporting",
-        "5+ Major Infrastructure Sites"
+        "4 Site Finance Staff Supervised",
+        "Subcontractor Contracts",
+        "Treasury & Fund Requests",
+        "Bi-Weekly 900+ Payroll"
       ],
       "points": [
-        "Manage project accounting, cost control, and Accounts Receivable (AR) collections for 5+ soil improvement projects, including New Priok Container Terminal 1, reporting directly in English to expatriate Project Managers and supervising up to 4 site finance staff.",
-        "Check each supplier invoice against its purchase order and delivery receipt before payment (three-way matching), and verify charges against vendor contracts.",
-        "Run daily bank reconciliations (zero unrecorded variances), cash flow forecasts, month-end closing, and corporate tax compliance, and prepare supporting documents for internal and external auditors.",
-        "Run bi-weekly payroll and the Human Resource Information System (HRIS) database for up to 900+ workers, covering attendance, overtime, allowances, loans, and statutory deductions.",
-        "Built an internal expense approval web app (gate-app.ai.studio) and Power BI and Looker Studio dashboards, replacing paper approval forms and giving Project Managers live visibility of site cash on hand.",
-        "Merged 14 payroll Excel files into one Google Sheets and Apps Script system and standardized reporting templates, cutting monthly closing preparation by 75% (from 4 person-days to 1).",
-        "Moved worker pay from cash and paper payslips to bank transfer and an online payslip portal, cutting payroll-day staffing by 83% (from 12 people to 2)."
+        "Lead project accounting and cost control for port infrastructure works and supervise four site finance staff.",
+        "Administer subcontractor contracts covering scope, contract value, rates, payment terms and retention, and check subcontractor invoices against contract terms.",
+        "Match supplier invoices to purchase orders and delivery receipts, prepare site-side owner progress-billing and change-order data for head-office invoicing, and supply cost data for the engineering team's Labour, Equipment, Materials and Subcontracts (LEMS) report.",
+        "Run daily bank reconciliation, cash-flow forecasting and month-end close; prepare internal and external audit documents.",
+        "Manage project treasury through period-based operating budgets, fund requests and cash-on-hand tracking by person in charge; maintain operating liquidity while limiting excess cash held at site.",
+        "Manage petty-cash and reimbursement workflows; administer bi-weekly payroll and HRIS for up to 900+ workers at peak, including attendance, overtime, allowances, loans and statutory deductions.",
+        "Initiated Google Sheets and Apps Script automations for accounting workflows (daily transaction-level Chart of Accounts tagging, data validation, reconciliation), the GATE expense-approval app and a Looker Studio cash-on-hand dashboard; combined 14 payroll Excel files into one coded system (monthly close preparation 4 person-days → 1) and piloted cash-to-bank payroll with online payslips at Kalibaru (payday staffing 12 → 2)."
       ]
     },
     {
-      "period": "Apr 2017 – Sep 2022",
+      "period": "Aug 2019 – Sep 2023",
       "company": "PT Geotekindo (Geoharbour Group)",
-      "role": "Project Accountant (Site Finance & Cost Control)",
-      "location": "Greater Jakarta & Bandung, Indonesia",
-      "projects": "Jakarta–Bandung High-Speed Railway · Meikarta Industrial Area · PIK 2 · PIK Golf Island",
+      "role": "Project Accountant & Finance Operation",
+      "location": "Greater Bandung, Indonesia",
+      "projects": "Jakarta–Bandung High-Speed Railway · Ground improvement bored pile",
       "tags": [
-        "3 Staff Mentored",
-        "HRIS Built From Scratch",
-        "Audit & Tax Compliance"
+        "3 Project Accountants Mentored",
+        "Budget-Variance Reviews",
+        "Audit-Ready Reporting"
       ],
       "points": [
-        "Managed site cash flow, budget checks, supplier invoice checks, and financial reporting for 4 soil improvement projects: Jakarta–Bandung High-Speed Railway, Meikarta Industrial Area, PIK 2, and PIK Golf Island.",
-        "Supervised up to 3 site finance staff on the Jakarta–Bandung High-Speed Railway project and prepared documents for quarterly and annual audits and statutory tax compliance.",
-        "Set up a shared Google Sheets payroll database with standard templates and data validation across all 4 sites, eliminating manual payroll calculation errors and rework."
+        "Supervised and mentored three project accountants on daily accounting, budget-variance reviews and cash-flow forecasting.",
+        "Worked with engineering and project management to align field expenditure with budget controls and prepare audit-ready financial reports."
+      ]
+    },
+    {
+      "period": "May 2018 – Jul 2019",
+      "company": "PT Geotekindo (Geoharbour Group)",
+      "role": "Project Accountant",
+      "location": "Cibatu, West Java",
+      "projects": "Meikarta Industrial Area · Ground improvement bored pile",
+      "tags": [
+        "Supplier Invoice Verification",
+        "Payroll Disbursement"
+      ],
+      "points": [
+        "Managed site cash flow, budget checks, supplier invoice verification and financial reporting; maintained project cost records for management reporting.",
+        "Managed project payroll disbursements by preparing payment schedules, coordinating fund availability and processing salary payments to project workers and staff."
+      ]
+    },
+    {
+      "period": "Apr 2017 – Apr 2018",
+      "company": "PT Geotekindo (Geoharbour Group)",
+      "role": "Project Accountant",
+      "location": "North Jakarta, Indonesia",
+      "projects": "PIK Golf Island & PIK 2 · Ground improvement prefabricated vertical drain",
+      "tags": [
+        "Two Concurrent Projects",
+        "Shared Payroll Templates"
+      ],
+      "points": [
+        "Managed site cash flow, budget checks, supplier invoice reviews and financial reporting across two concurrent coastal-development projects.",
+        "Managed project payroll disbursements, coordinating payment preparation and execution to ensure accurate, timely salary payments.",
+        "Standardized expense verification, reimbursement workflows and payroll data validation; set up shared payroll templates for PIK Golf Island / PIK 2, reducing manual errors and rework."
       ]
     },
     {
@@ -240,8 +270,8 @@
         "Month & Year-End Closing"
       ],
       "points": [
-        "Compiled site-level financial data into monthly, quarterly, and annual management reports for oil and gas outsourcing contracts.",
-        "Recorded project expenses under internal control procedures, reconciled project accounts, and completed month-end and year-end closings on schedule."
+        "Recorded and verified project expenses in the accounting system in line with internal controls and established procedures.",
+        "Supported budget tracking, cash-flow projections and monthly, quarterly and year-end reporting; coordinated financial documentation with project teams."
       ]
     }
   ],
@@ -251,19 +281,19 @@
       "category": "accounting",
       "roleTag": "ACCOUNTANT & COST CONTROL",
       "title": "Project Accounting, Closing & Tax Compliance",
-      "summary": "End-to-end cost control, three-way matching, COA allocation, general ledger reconciliations, AP/AR, and audit-ready closing across 5+ active project sites.",
+      "summary": "End-to-end cost control, three-way matching, COA allocation, AP/AR support and audit-ready closing across active project sites.",
       "items": [
         "Multi-project cost tracking, budgeting & budget vs. actual variance analysis",
         "Three-way matching (PO, delivery receipt & supplier invoice) & vendor contract checks",
-        "Accounts Payable (AP), Accounts Receivable (AR) collections, accruals & month/year-end closing",
+        "Accounts Payable (AP) & Accounts Receivable (AR) support, accruals & month/year-end closing",
         "General ledger reconciliations, corporate tax compliance (certified in Indonesian Brevet A & B tax course) & audit support"
       ],
       "tools": [
-        "Xero (Certified L1 & L2)",
+        "Xero (Certified L1 & L2, no production use)",
         "Three-Way Matching",
-        "PSAK (Indonesian GAAP) / Internal Controls",
+        "Internal Controls & Audit Support",
         "Corporate tax compliance (Brevet A & B)",
-        "ISO 9001:2015 Auditor"
+        "ISO 9001:2015 Internal Auditor (trained)"
       ],
       "projectIndex": 0
     },
@@ -272,12 +302,14 @@
       "category": "treasury",
       "roleTag": "TREASURY & CASH CONTROL",
       "title": "Multi-Site Cash Flow, Liquidity & Daily Bank Recon",
-      "summary": "Consolidated cash visibility and daily reconciliation discipline across project bank accounts with zero unrecorded bank variances.",
+      "summary": "Consolidated cash visibility, period-based budgets and daily reconciliation discipline across project bank accounts.",
       "items": [
-        "Daily multi-bank statement reconciliations (0 unrecorded variances)",
+        "Daily bank reconciliations & cash-flow forecasting",
         "Multi-site cash flow reporting & liquidity forecasting",
-        "Petty cash control, live cash-on-hand visibility & idle-cash minimization",
-        "Inter-project account reconciliations & disbursement control"
+        "Petty cash, reimbursements & live cash-on-hand tracking by person in charge",
+        "Inter-project account reconciliations & disbursement control",
+        "Period-based operating budgets, fund requests & liquidity control (limiting excess cash held at site)",
+        "Subcontractor contract administration & progress-billing / change-order data for head-office invoicing"
       ],
       "tools": [
         "Daily Bank Recon",
@@ -295,7 +327,7 @@
       "summary": "High-volume payroll coordination, HRIS master data integrity, statutory tax deductions, bank payout files, and self-service digital payslips.",
       "items": [
         "Unified HRIS employee master database & 14-file consolidation pipeline",
-        "Bi-weekly bank transfer payroll for 900+ workers (staffing cut 12 → 2)",
+        "Bi-weekly payroll & HRIS for 900+ workers; cash-to-bank payroll piloted at Kalibaru (staffing 12 → 2)",
         "Attendance, overtime, meal allowance & loan reconciliation",
         "Statutory income tax deductions & Worker ESS digital payslip portal"
       ],
@@ -320,7 +352,7 @@
         "Cut monthly closing prep from 4 person-days to 1 across multi-site reporting"
       ],
       "tools": [
-        "Xero",
+        "Xero (certified, no production use)",
         "Microsoft Power BI",
         "Looker Studio",
         "Custom Internal ERP",
@@ -343,8 +375,8 @@
       "tools": [
         "Google Apps Script",
         "AppSheet",
-        "AI Agent Workflows",
-        "Google AI Studio"
+        "n8n",
+        "Hermes Agent & Antigravity (AI-assisted build)"
       ],
       "projectIndex": 0
     }
@@ -353,7 +385,7 @@
     {
       "date": "May 2015",
       "title": "Bachelor’s Degree in Accounting (S.Akun.)",
-      "issuer": "Universitas Advent Indonesia, Bandung",
+      "issuer": "Adventist University of Indonesia, Bandung",
       "detail": "GPA 3.05 / 4.00"
     },
     {
@@ -378,7 +410,7 @@
     },
     {
       "date": "Aug 2026",
-      "title": "Mini Bootcamp: AI Agent & Automation for Non-Tech Professionals",
+      "title": "Mini Bootcamp: AI Agent & Automation for Non-Tech Professionals — Cohort 2",
       "issuer": "Belajarlagi",
       "detail": "Credential ID: BL-MBAA2-2026071",
       "preview": "/public/images/certificates/belajarlagi-ai-agent-automation-2026.jpg",
@@ -386,16 +418,16 @@
     },
     {
       "date": "Jan 2026",
-      "title": "Practical Training: Analyzing & Visualizing Data with Microsoft Power BI",
-      "issuer": "Taalenta Inteleksia",
+      "title": "Power BI Dashboard Building — Batch 9",
+      "issuer": "PT Taalenta Digital Inteleksia",
       "detail": "Credential ID: 60690/SRT-W/TLNT-O/I/2026",
       "preview": "/public/images/certificates/taalenta-power-bi-2026.jpg",
       "pdf": "/public/certificates/taalenta-power-bi-2026.pdf"
     },
     {
       "date": "Aug 2022",
-      "title": "Applied Corporate and Individual Tax Compliance Training",
-      "issuer": "Institute of Indonesia Chartered Accountants (IAI)",
+      "title": "Applied Tax Brevet A & B e-SPT Training",
+      "issuer": "Ikatan Akuntan Indonesia (IAI)",
       "detail": "Certificate No. 99867",
       "preview": "/public/images/certificates/iai-brevet-pajak-ab-2022.jpg",
       "pdf": "/public/certificates/iai-brevet-pajak-ab-2022.pdf"
@@ -472,17 +504,17 @@
     {
       "type": "DAY-ONE OWNERSHIP",
       "title": "Step in & run complex finance ops end to end",
-      "description": "11 years owning project accounting, AP/AR, cost control, treasury, bi-weekly 900+ payroll, month-end closing, and supervising up to 4 site finance staff while reporting directly in English to expatriate Project Managers."
+      "description": "9 years in project accounting and 11 years in accounting overall — owning cost control, AP/AR support, treasury, bi-weekly 900+ payroll, month-end closing and audit documents, and supervising up to four site finance staff."
     },
     {
       "type": "CONTROL & AUDIT DISCIPLINE",
-      "title": "Zero variance mindset across multi-site accounts",
-      "description": "Enforce daily multi-bank reconciliations, three-way matching, Chart of Accounts consistency, vendor contract verification, Xero & statutory tax compliance, and ISO 9001:2015 audit readiness across every site."
+      "title": "Controls-first discipline across multi-site accounts",
+      "description": "Enforce daily bank reconciliations, three-way matching, Chart of Accounts consistency, subcontractor contract verification, statutory tax compliance and ISO 9001:2015 audit readiness across sites."
     },
     {
       "type": "PROCESS & AI AUTOMATION",
       "title": "Fix the bottleneck, then automate the workflow",
-      "description": "Instead of adding expensive tools over broken spreadsheets, I standardize the operating process first and build fit-for-purpose ERPs, Apps Script workflows, AI automations, and Power BI dashboards."
+      "description": "Instead of adding expensive tools over broken spreadsheets, I standardize the operating process first and build fit-for-purpose internal apps, Apps Script workflows, AI automations and BI dashboards."
     }
   ]
 }

@@ -4,6 +4,46 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const DIMS={"/public/images/ess-attendance.jpg":[467,864],"/public/images/ess-login.jpg":[461,822],"/public/images/ess-payslip-redacted.jpg":[484,867],"/public/images/gate-login.jpg":[1024,488],"/public/images/gate-transactions-redacted.jpg":[1917,942],"/public/images/certificates/belajarlagi-ai-agent-automation-2026.jpg":[1400,990],"/public/images/certificates/bsi-iso-9001-internal-auditor-2016.jpg":[1400,989],"/public/images/certificates/efset-english-c1-2022.jpg":[1241,1755],"/public/images/certificates/iai-brevet-pajak-ab-2022.jpg":[1275,1650],"/public/images/certificates/taalenta-power-bi-2026.jpg":[1400,990],"/public/images/certificates/xero-l1-certified-associate-2026.jpg":[1400,990],"/public/images/certificates/xero-l2-certified-professional-2026.jpg":[1400,990]};
 const dimAttr=src=>{const d=DIMS[src];return d?` width="${d[0]}" height="${d[1]}"`:"";};
 const p=portfolio.profile;
+const languageOptions=[
+ {group:"Default",code:"en",name:"English",native:"English",icon:"🌐",regions:[{label:"Global",aliases:["international"]},{label:"United Kingdom",aliases:["UK","Britain","Great Britain","England"]},{label:"United States",aliases:["US","USA","America"]},{label:"Australia",aliases:[]},{label:"Canada",aliases:[]},{label:"New Zealand",aliases:["NZ"]}]},
+ {group:"Non-Latin scripts",code:"zh",name:"Chinese",native:"中文",icon:"🇨🇳",regions:[{label:"China",aliases:["Tiongkok","中国"]},{label:"Taiwan",aliases:["台湾"]},{label:"Singapore",aliases:["Singapura","新加坡"]}]},
+ {group:"Non-Latin scripts",code:"ja",name:"Japanese",native:"日本語",icon:"🇯🇵",regions:[{label:"Japan",aliases:["Jepang","日本"]}]},
+ {group:"Non-Latin scripts",code:"ko",name:"Korean",native:"한국어",icon:"🇰🇷",regions:[{label:"South Korea",aliases:["Korea Selatan","대한민국"]}]},
+ {group:"Non-Latin scripts",code:"ar",name:"Arabic",native:"العربية",icon:"🇸🇦",regions:[{label:"United Arab Emirates",aliases:["UAE","Uni Emirat Arab","الإمارات"]},{label:"Saudi Arabia",aliases:["Arab Saudi","السعودية"]},{label:"Qatar",aliases:["قطر"]},{label:"Kuwait",aliases:["الكويت"]},{label:"Bahrain",aliases:["البحرين"]},{label:"Oman",aliases:["عمان"]},{label:"Egypt",aliases:["Mesir","مصر"]}]},
+ {group:"Non-Latin scripts",code:"ru",name:"Russian",native:"Русский",icon:"🇷🇺",regions:[{label:"Russia",aliases:["Rusia","Россия"]},{label:"Belarus",aliases:["Belarusia","Беларусь"]},{label:"Kazakhstan",aliases:["Казахстан"]},{label:"Kyrgyzstan",aliases:["Kirgizstan","Кыргызстан"]}]},
+ {group:"Non-Latin scripts",code:"el",name:"Greek",native:"Ελληνικά",icon:"🇬🇷",regions:[{label:"Greece",aliases:["Yunani","Ελλάδα"]},{label:"Cyprus",aliases:["Siprus","Κύπρος"]}]},
+ {group:"Nordic languages",code:"da",name:"Danish",native:"Dansk",icon:"🇩🇰",regions:[{label:"Denmark",aliases:["Denmark","Danmark"]},{label:"Greenland",aliases:["Kalaallit Nunaat"]},{label:"Faroe Islands",aliases:["Kepulauan Faroe","Føroyar"]}]},
+ {group:"Nordic languages",code:"no",name:"Norwegian",native:"Norsk",icon:"🇳🇴",regions:[{label:"Norway",aliases:["Norwegia","Norge"]}]},
+ {group:"Nordic languages",code:"sv",name:"Swedish",native:"Svenska",icon:"🇸🇪",regions:[{label:"Sweden",aliases:["Swedia","Sverige"]}]},
+ {group:"Nordic languages",code:"fi",name:"Finnish",native:"Suomi",icon:"🇫🇮",regions:[{label:"Finland",aliases:["Suomi"]}]},
+ {group:"Nordic languages",code:"is",name:"Icelandic",native:"Íslenska",icon:"🇮🇸",regions:[{label:"Iceland",aliases:["Islandia","Ísland"]}]},
+ {group:"European languages",code:"de",name:"German",native:"Deutsch",icon:"🇩🇪",regions:[{label:"Germany",aliases:["Jerman","Deutschland"]},{label:"Austria",aliases:["Österreich"]},{label:"Switzerland",aliases:["Swiss","Schweiz","Suisse"]},{label:"Luxembourg",aliases:["Luksemburg"]},{label:"Liechtenstein",aliases:[]},{label:"Belgium",aliases:["Belgia"]}]},
+ {group:"European languages",code:"nl",name:"Dutch",native:"Nederlands",icon:"🇳🇱",regions:[{label:"Netherlands",aliases:["Belanda","Holland"]},{label:"Belgium (Flanders)",aliases:["Belgia","Vlaanderen"]},{label:"Suriname",aliases:[]}]},
+ {group:"European languages",code:"fr",name:"French",native:"Français",icon:"🇫🇷",regions:[{label:"France",aliases:["France"]},{label:"Belgium",aliases:["Belgia","Belgique"]},{label:"Switzerland",aliases:["Swiss","Suisse"]},{label:"Canada (Québec)",aliases:["Canada","Quebec"]},{label:"Luxembourg",aliases:["Luksemburg"]},{label:"Monaco",aliases:[]}]}
+];
+const languageDialog=$("#languageDialog"),languageToggle=$("#languageToggle"),languageSearch=$("#languageSearch"),languageList=$("#languageOptions");
+const currentLanguage=new URL(location.href).searchParams.get("_x_tr_tl")||"en";
+const activeLanguage=languageOptions.find(language=>language.code===currentLanguage)||languageOptions[0];
+document.documentElement.lang=activeLanguage.code;
+document.documentElement.dir=activeLanguage.code==="ar"?"rtl":"ltr";
+$(".language-toggle-code").textContent=activeLanguage.code.toUpperCase();
+languageToggle.setAttribute("aria-label",`Choose language or region. Current language: ${activeLanguage.name}`);
+const foldText=value=>String(value).normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
+function renderLanguages(){
+ const query=foldText(languageSearch.value.trim());
+ const matches=languageOptions.filter(language=>foldText([language.name,language.native,language.code,language.group,...language.regions.flatMap(region=>[region.label,...region.aliases])].join(" ")).includes(query));
+ $("#languageResultCount").textContent=query?`${matches.length} ${matches.length===1?"MATCH":"MATCHES"}`:`${languageOptions.length} LANGUAGES`;
+ languageList.innerHTML=matches.length?matches.map((language,index)=>`${index===0||matches[index-1].group!==language.group?`<div class="language-group-label mono">${esc(language.group)}</div>`:""}<button type="button" class="language-option" role="option" aria-selected="${language.code===currentLanguage}" aria-label="${esc(`${language.name}, ${language.native}, ${language.code}. Available in ${language.regions.map(region=>region.label).join(", ")}`)}" data-language-code="${language.code}"><span class="language-option-main"><span class="language-option-icon" aria-hidden="true">${language.icon}</span><span class="language-option-names"><span class="language-option-name">${esc(language.name)}</span>${language.code!=="en"?`<span class="language-option-native" lang="${language.code}">${esc(language.native)}</span>`:""}</span><span class="language-option-code mono">${language.code.toUpperCase()}</span></span><span class="language-region-list">${language.regions.map(region=>`<span class="language-region">${esc(region.label)}</span>`).join("")}</span></button>`).join(""):`<p class="language-no-results">No language or region matches “${esc(languageSearch.value.trim())}”.</p>`;
+}
+renderLanguages();
+languageToggle.addEventListener("click",()=>{languageDialog.showModal();languageSearch.focus()});
+$("#closeLanguageDialog").addEventListener("click",()=>languageDialog.close());
+languageDialog.addEventListener("close",()=>{languageSearch.value="";renderLanguages();languageToggle.focus()});
+languageDialog.addEventListener("click",event=>{if(event.target===languageDialog)languageDialog.close()});
+languageSearch.addEventListener("input",renderLanguages);
+languageSearch.addEventListener("keydown",event=>{if(event.key==="ArrowDown"){const first=languageList.querySelector(".language-option");if(first){event.preventDefault();first.focus()}}else if(event.key==="Enter"){const first=languageList.querySelector(".language-option");if(first){event.preventDefault();first.click()}}});
+languageList.addEventListener("keydown",event=>{if(!["ArrowDown","ArrowUp","Home","End"].includes(event.key))return;const options=[...languageList.querySelectorAll(".language-option")];const index=options.indexOf(event.target.closest(".language-option"));if(index<0)return;event.preventDefault();const next=event.key==="Home"?0:event.key==="End"?options.length-1:(index+(event.key==="ArrowDown"?1:-1)+options.length)%options.length;options[next].focus()});
+languageList.addEventListener("click",event=>{const option=event.target.closest("[data-language-code]");if(!option)return;const code=option.dataset.languageCode;const target=new URL("https://djollypranata-github-io.translate.goog/");target.pathname=location.pathname;target.hash=location.hash;if(code==="en"){window.location.assign("https://djollypranata.github.io"+location.pathname+location.hash);return}target.searchParams.set("_x_tr_sl","en");target.searchParams.set("_x_tr_tl",code);target.searchParams.set("_x_tr_hl","en-US");target.searchParams.set("_x_tr_pto","wapp");window.location.assign(target.href)});
 $("#status").textContent=p.status;
 $("#year").textContent=new Date().getFullYear();
 $("#contactEmail").href=`mailto:${p.email}?subject=${encodeURIComponent(p.emailSubject||"Opportunity to work together")}`;
